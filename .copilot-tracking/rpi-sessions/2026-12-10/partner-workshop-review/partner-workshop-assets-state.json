@@ -1,0 +1,78 @@
+{
+  "task_id": "partner-workshop-assets",
+  "task_slug": "partner-workshop-assets",
+  "session_name": "Partner workshop review",
+  "parent_task": null,
+  "child_tasks": [],
+  "mode": "manual",
+  "active_phase": "Research",
+  "status": "active",
+  "session_status": "stopped",
+  "artifact_paths": {
+    "research": ".copilot-tracking/research/2026-12-10/partner-workshop-assets-research.md",
+    "plan": null,
+    "critique": null,
+    "changes": null,
+    "review": null
+  },
+  "documents": {
+    "research": [
+      ".copilot-tracking/research/2026-12-10/partner-workshop-assets-research.md"
+    ],
+    "plan": [],
+    "critique": [],
+    "changes": [],
+    "review": []
+  },
+  "confirmed_decisions": [
+    {
+      "decision": "RPI participation and progression",
+      "status": "manual",
+      "evidence": "User selected Work through each phase with me on 2026-12-10"
+    },
+    {
+      "decision": "Automatic session scope",
+      "status": "not-applicable",
+      "evidence": "Manual research-only request"
+    },
+    {
+      "decision": "Research decision participation",
+      "status": "user-owned",
+      "evidence": "Manual RPI context"
+    },
+    {
+      "decision": "Research disposition",
+      "status": "executed",
+      "evidence": ".copilot-tracking/research/2026-12-10/partner-workshop-assets-research.md"
+    },
+    {
+      "decision": "Facilitator default format",
+      "status": "single-team",
+      "evidence": "docs/getting-started/partner-workshop.md and partner-workshop-role-tracks.md"
+    },
+    {
+      "decision": "Diagram route",
+      "status": "architecture-diagrams-skill",
+      "evidence": ".github/skills/hve-core/architecture-diagrams/SKILL.md; no Arch Diagram Builder agent exists in this checkout"
+    }
+  ],
+  "blockers": [],
+  "next_action": {
+    "phase": "Research",
+    "action": "Wait for the user to request a facilitator plan, a walkthrough, refinement, or closeout"
+  },
+  "prioritized_follow_ups": [
+    {
+      "rank": 1,
+      "task": "Select one HVE Core installation route and verify the participant agent picker",
+      "rationale": "Current install guidance conflicts with the workshop setup guide",
+      "evidence": "docs/getting-started/install.md; docs/getting-started/partner-workshop-setup.md"
+    },
+    {
+      "rank": 2,
+      "task": "Confirm tracking-artifact protection and human review owners",
+      "rationale": "The checkout has no root .gitignore and workshop outputs remain draft",
+      "evidence": "docs/getting-started/install.md; docs/getting-started/partner-workshop-setup.md"
+    }
+  ]
+}

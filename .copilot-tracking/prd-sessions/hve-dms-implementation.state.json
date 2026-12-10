@@ -1,0 +1,130 @@
+{
+  "schemaVersion": "PRD_SESSION_STATE_V1",
+  "sessionName": "hve-dms-implementation",
+  "prdId": "PRD-2026-12-001",
+  "prdFile": ".copilot-tracking/prd-sessions/hve-dms-implementation-prd.md",
+  "currentPhase": "Build",
+  "status": "draft",
+  "version": "0.1.0",
+  "lastAccessed": "2026-12-10T12:53:08+08:00",
+  "phaseSkillsLoaded": [
+    "prd-author#assess",
+    "prd-author#discover",
+    "prd-author#create",
+    "prd-author#build"
+  ],
+  "sessionContext": ".copilot-tracking/research/2026-12-10/hve-dms-implementation-session-context.md",
+  "evidenceRoot": ".copilot-tracking/research/workshop-input/",
+  "sourceBrd": ".copilot-tracking/brd-sessions/hve-dms-implementation-brd.md",
+  "sourceBrdId": "BRD-2026-12-001",
+  "researchArtifacts": [
+    ".copilot-tracking/research/2026-12-10/hve-dms-context-discovery-research.md",
+    ".copilot-tracking/research/2026-12-10/hve-dms-implementation-research.md"
+  ],
+  "questionsAsked": [],
+  "answeredQuestions": {},
+  "referencesProcessed": [
+    {
+      "file": ".copilot-tracking/brd-sessions/hve-dms-implementation-brd.md",
+      "status": "integrated",
+      "authority": "draft business-requirement baseline"
+    },
+    {
+      "file": ".copilot-tracking/research/2026-12-10/hve-dms-context-discovery-research.md",
+      "status": "integrated",
+      "authority": "primary approved-evidence synthesis"
+    },
+    {
+      "file": ".copilot-tracking/research/workshop-input/requirements/02-requirements.docx",
+      "status": "integrated"
+    },
+    {
+      "file": ".copilot-tracking/research/workshop-input/design/04-experience-draft.docx",
+      "status": "integrated"
+    },
+    {
+      "file": ".copilot-tracking/research/workshop-input/design/04a-user-journey-map.png",
+      "status": "integrated"
+    },
+    {
+      "file": ".copilot-tracking/research/workshop-input/architecture/05-architecture-and-publication-notes.docx",
+      "status": "integrated"
+    },
+    {
+      "file": ".copilot-tracking/research/workshop-input/architecture/05c-agent-validation-test-set.xlsx",
+      "status": "integrated"
+    }
+  ],
+  "nextActions": [
+    "Obtain qualified human review of the PRD draft",
+    "Resolve or assign OQ-001 through OQ-008",
+    "Validate technical feasibility and surface support",
+    "Reconcile the 85 percent readiness gate with the 100 percent pilot target",
+    "Advance to PRD Validate only after ownership and evidence gates are reviewed"
+  ],
+  "qualityChecks": [
+    "latest-session-context-confirmed",
+    "latest-research-integrated",
+    "draft-brd-integrated",
+    "target-users-and-jobs-recorded",
+    "journeys-recorded",
+    "scope-and-non-goals-recorded",
+    "functional-and-non-functional-requirements-recorded",
+    "data-and-ai-guardrails-recorded",
+    "failure-cases-recorded",
+    "accessibility-needs-recorded",
+    "success-metrics-labelled-proposed",
+    "testable-acceptance-criteria-included",
+    "human-review-pending"
+  ],
+  "humanReview": {
+    "status": "pending",
+    "reviewer": null,
+    "reviewedAt": null,
+    "comments": []
+  },
+  "hardExitGate": {
+    "assessExit": true,
+    "discoverExit": true,
+    "createExit": true,
+    "buildExit": false,
+    "blockingReason": "Sponsor, product owner, licence, label, metadata gate, technical feasibility, and operational ownership decisions remain open"
+  },
+  "decisions": [
+    {
+      "id": "DD-001",
+      "status": "proposed",
+      "summary": "Use an internal three-library Microsoft 365 pilot as the first product slice"
+    },
+    {
+      "id": "DD-002",
+      "status": "open-alternative",
+      "summary": "Evaluate a declarative Microsoft 365 Copilot agent for licensed users"
+    },
+    {
+      "id": "DD-003",
+      "status": "proposed",
+      "summary": "Defer custom Azure retrieval and external publication"
+    },
+    {
+      "id": "D13",
+      "status": "open",
+      "summary": "Reconcile 85 percent metadata readiness with 100 percent accepted pilot completeness"
+    }
+  ],
+  "openQuestions": [
+    "OQ-001",
+    "OQ-002",
+    "OQ-003",
+    "OQ-004",
+    "OQ-005",
+    "OQ-006",
+    "OQ-007",
+    "OQ-008"
+  ],
+  "userPreferences": {
+    "detail-level": "concise",
+    "question-style": "structured",
+    "evidence-boundary": "approved workshop evidence only"
+  }
+}

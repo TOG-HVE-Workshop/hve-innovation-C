@@ -1,0 +1,119 @@
+{
+  "schemaVersion": "BRD_SESSION_STATE_V1",
+  "sessionName": "hve-dms-implementation",
+  "brdId": "BRD-2026-12-001",
+  "brdFile": ".copilot-tracking/brd-sessions/hve-dms-implementation-brd.md",
+  "currentPhase": "Discover",
+  "status": "draft",
+  "version": "0.1.0",
+  "lastAccessed": "2026-12-10T12:47:54+08:00",
+  "phaseSkillsLoaded": [
+    "brd-author#discover"
+  ],
+  "sessionContext": ".copilot-tracking/research/2026-12-10/hve-dms-implementation-session-context.md",
+  "evidenceRoot": ".copilot-tracking/research/workshop-input/",
+  "researchArtifacts": [
+    ".copilot-tracking/research/2026-12-10/hve-dms-context-discovery-research.md",
+    ".copilot-tracking/research/2026-12-10/hve-dms-implementation-research.md"
+  ],
+  "questionsAsked": [],
+  "answeredQuestions": {},
+  "referencesProcessed": [
+    {
+      "file": ".copilot-tracking/research/workshop-input/sme/01-context-pack.docx",
+      "status": "integrated"
+    },
+    {
+      "file": ".copilot-tracking/research/workshop-input/sme/01a-stakeholder-interview-notes.pdf",
+      "status": "integrated"
+    },
+    {
+      "file": ".copilot-tracking/research/workshop-input/sme/01c-document-inventory-sample.xlsx",
+      "status": "integrated"
+    },
+    {
+      "file": ".copilot-tracking/research/workshop-input/sme/01d-sample-knowledge-source-document-management-standard.pdf",
+      "status": "integrated"
+    },
+    {
+      "file": ".copilot-tracking/research/workshop-input/requirements/02-requirements.docx",
+      "status": "integrated"
+    },
+    {
+      "file": ".copilot-tracking/research/workshop-input/design/04-experience-draft.docx",
+      "status": "integrated"
+    },
+    {
+      "file": ".copilot-tracking/research/workshop-input/architecture/05-architecture-and-publication-notes.docx",
+      "status": "integrated"
+    },
+    {
+      "file": ".copilot-tracking/research/workshop-input/architecture/05c-agent-validation-test-set.xlsx",
+      "status": "integrated"
+    },
+    {
+      "file": ".copilot-tracking/research/workshop-input/integration/06-solution-integration-handoff.pdf",
+      "status": "integrated"
+    },
+    {
+      "file": ".copilot-tracking/research/workshop-input/publication/07-publication-readiness-checklist.pdf",
+      "status": "integrated"
+    }
+  ],
+  "nextActions": [
+    "Obtain qualified human review of the BRD outline",
+    "Resolve or assign OQ-001 through OQ-010",
+    "Confirm whether numeric targets are accepted for the planning baseline",
+    "Advance to BRD Define only after Discover scope and ownership are approved"
+  ],
+  "qualityChecks": [
+    "latest-session-context-confirmed",
+    "evidence-boundary-preserved",
+    "fact-assumption-separation-recorded",
+    "business-rules-documented",
+    "scope-and-non-goals-documented",
+    "testable-acceptance-criteria-included",
+    "human-review-pending"
+  ],
+  "humanReview": {
+    "status": "pending",
+    "reviewer": null,
+    "reviewedAt": null,
+    "comments": []
+  },
+  "hardExitGate": {
+    "scopeBounded": true,
+    "stakeholderOwnershipExplicit": false,
+    "assumptionsAndConstraintsReviewable": true,
+    "seedArtifactsInternallyConsistent": true,
+    "discoverExit": false,
+    "blockingReason": "Executive sponsor, budget owner, product owner, and several operational decision owners remain TBC"
+  },
+  "decisionRecords": [
+    {
+      "id": "DD-001",
+      "status": "proposed",
+      "summary": "Internal three-library Microsoft 365 pilot is the first delivery option"
+    },
+    {
+      "id": "DD-002",
+      "status": "alternative",
+      "summary": "Declarative Microsoft 365 Copilot agent may be evaluated for licensed users"
+    },
+    {
+      "id": "DD-003",
+      "status": "proposed",
+      "summary": "Custom Azure retrieval and external publication remain outside the first scope"
+    },
+    {
+      "id": "DD-004",
+      "status": "open",
+      "summary": "Clarify 85% metadata readiness versus 100% pilot completeness"
+    }
+  ],
+  "userPreferences": {
+    "detail-level": "concise",
+    "question-style": "structured",
+    "evidence-boundary": "approved workshop evidence only"
+  }
+}

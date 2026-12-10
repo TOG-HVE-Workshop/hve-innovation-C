@@ -1,0 +1,90 @@
+{
+  "task_id": "hve-dms-lean-canvas",
+  "task_slug": "hve-dms-lean-canvas",
+  "session_name": "HVE DMS Implementation",
+  "parent_task": null,
+  "child_tasks": [],
+  "mode": "manual",
+  "active_phase": "Research",
+  "status": "active",
+  "session_status": "stopped",
+  "artifact_paths": {
+    "research": ".copilot-tracking/research/2026-12-10/hve-dms-context-discovery-research.md",
+    "plan": null,
+    "critique": null,
+    "changes": null,
+    "review": null
+  },
+  "documents": {
+    "research": [
+      ".copilot-tracking/research/2026-12-10/hve-dms-implementation-research.md",
+      ".copilot-tracking/research/2026-12-10/dms-user-workflow-research.md",
+      ".copilot-tracking/research/2026-12-10/hve-dms-context-discovery-research.md"
+    ],
+    "plan": [],
+    "critique": [],
+    "changes": [],
+    "review": []
+  },
+  "confirmed_decisions": [
+    {
+      "decision": "Research decision participation",
+      "status": "user-retained",
+      "evidence": "Manual phase-by-phase mode selected earlier in the RPI conversation"
+    },
+    {
+      "decision": "Research evidence boundary",
+      "status": "current",
+      "evidence": ".copilot-tracking/research/2026-12-10/hve-dms-implementation-session-context.md permits only approved workshop evidence"
+    },
+    {
+      "decision": "Research completion",
+      "status": "complete-human-reviewed",
+      "evidence": "Uploaded synthetic workshop package synthesized into .copilot-tracking/research/2026-12-10/hve-dms-implementation-research.md and .copilot-tracking/research/workshop-input/leancanvas.md"
+    },
+    {
+      "decision": "Current research target",
+      "status": "context-discovery",
+      "evidence": "User invoked /rpi-research to research approved workshop inputs for business facts, users, rules, constraints, failures, AI guardrails, open questions, and alternatives"
+    },
+    {
+      "decision": "Planning gate",
+      "status": "human-review-complete",
+      "evidence": "User approved the refreshed canvas and research synthesis as the workshop evidence baseline on 2026-12-10; repository checkboxes remain for manual human marking"
+    },
+    {
+      "decision": "Context discovery",
+      "status": "complete",
+      "evidence": ".copilot-tracking/research/2026-12-10/hve-dms-context-discovery-research.md"
+    },
+    {
+      "decision": "Metadata readiness threshold",
+      "status": "unresolved",
+      "evidence": "C36 and C41 distinguish an 85% connection/readiness threshold from 100% pilot completeness; definition is needed during Planning"
+    },
+    {
+      "decision": "External publication",
+      "status": "deferred",
+      "evidence": "C37 and C43 support internal-first publication; external listing requires later security, operational, partner, and commercial gates"
+    }
+  ],
+  "blockers": [
+    {
+      "id": "planning-gates",
+      "summary": "Sponsor, baseline, labels, licensing, permissions, ownership, and role reviews remain unresolved",
+      "resolution": "Carry these as explicit decision gates and evidence tasks in planning; implementation waits for their resolution"
+    }
+  ],
+  "next_action": {
+    "phase": "Plan",
+    "action": "Wait for an explicit /rpi-plan request"
+  },
+  "prioritized_follow_ups": [
+    {
+      "rank": 1,
+      "task": "Plan the internal three-library workshop MVP",
+      "rationale": "Context discovery is complete and the approved baseline supports a focused Planning handoff",
+      "evidence": ".copilot-tracking/research/2026-12-10/hve-dms-context-discovery-research.md"
+    }
+  ]
+}

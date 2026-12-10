@@ -1,0 +1,55 @@
+{
+  "task_id": "partner-workshop-assets",
+  "task_slug": "partner-workshop-assets",
+  "session_name": "Partner workshop assets",
+  "parent_task": null,
+  "child_tasks": [],
+  "mode": "manual",
+  "active_phase": "Research",
+  "status": "active",
+  "session_status": "stopped",
+  "artifact_paths": {
+    "research": ".copilot-tracking/research/2026-12-10/partner-workshop-assets-research.md",
+    "plan": null,
+    "critique": null,
+    "changes": null,
+    "review": null
+  },
+  "documents": {
+    "research": [
+      ".copilot-tracking/research/2026-12-10/partner-workshop-assets-research.md"
+    ],
+    "plan": [],
+    "critique": [],
+    "changes": [],
+    "review": []
+  },
+  "confirmed_decisions": [
+    {
+      "decision": "Research decision participation",
+      "status": "user-retained",
+      "evidence": "User selected 'Work through each phase with me' for this RPI session"
+    },
+    {
+      "decision": "Subagent use",
+      "status": "none",
+      "evidence": "Bounded repository review can be completed directly"
+    },
+    {
+      "decision": "Planning critique",
+      "status": "standard",
+      "evidence": "Default for a possible first task; Plan is not yet authorized"
+    },
+    {
+      "decision": "Research completion",
+      "status": "complete",
+      "evidence": "Three-wave repository research completed in .copilot-tracking/research/2026-12-10/partner-workshop-assets-research.md"
+    }
+  ],
+  "blockers": [],
+  "next_action": {
+    "phase": "Plan",
+    "action": "Await explicit /rpi-plan request for a facilitator runbook or preflight remediation plan"
+  },
+  "prioritized_follow_ups": []
+}

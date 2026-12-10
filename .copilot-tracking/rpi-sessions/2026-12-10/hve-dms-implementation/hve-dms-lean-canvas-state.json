@@ -3,10 +3,16 @@
   "task_slug": "hve-dms-lean-canvas",
   "session_name": "HVE DMS Implementation",
   "parent_task": null,
-  "child_tasks": [],
+  "child_tasks": [
+    {
+      "task_id": "hve-dms-first-mvp",
+      "task_slug": "hve-dms-first-mvp",
+      "state_path": ".copilot-tracking/rpi-sessions/2026-12-10/hve-dms-implementation/hve-dms-first-mvp-state.json"
+    }
+  ],
   "mode": "manual",
   "active_phase": "Research",
-  "status": "active",
+  "status": "completed",
   "session_status": "stopped",
   "artifact_paths": {
     "research": ".copilot-tracking/research/2026-12-10/hve-dms-context-discovery-research.md",
@@ -58,6 +64,11 @@
       "evidence": ".copilot-tracking/research/2026-12-10/hve-dms-context-discovery-research.md"
     },
     {
+      "decision": "Planning continuation",
+      "status": "completed",
+      "evidence": "User invoked /rpi-plan for hve-dms-first-mvp; child plan and standard critique are complete and linked at .copilot-tracking/rpi-sessions/2026-12-10/hve-dms-implementation/hve-dms-first-mvp-state.json"
+    },
+    {
       "decision": "Metadata readiness threshold",
       "status": "unresolved",
       "evidence": "C36 and C41 distinguish an 85% connection/readiness threshold from 100% pilot completeness; definition is needed during Planning"
@@ -82,14 +93,7 @@
   ],
   "next_action": {
     "phase": "Plan",
-    "action": "Wait for an explicit /rpi-plan request"
+    "action": "Wait for a separate explicit /rpi-implement request; current request prohibits implementation and publication"
   },
-  "prioritized_follow_ups": [
-    {
-      "rank": 1,
-      "task": "Plan the internal three-library workshop MVP with Microsoft Foundry as a conditional option",
-      "rationale": "Context discovery now includes current Foundry evidence while preserving Copilot Studio as the default",
-      "evidence": ".copilot-tracking/research/2026-12-10/hve-dms-context-discovery-research.md"
-    }
-  ]
+  "prioritized_follow_ups": []
 }

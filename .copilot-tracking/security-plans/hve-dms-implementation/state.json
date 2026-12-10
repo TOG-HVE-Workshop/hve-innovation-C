@@ -1,0 +1,55 @@
+{
+  "projectSlug": "hve-dms-implementation",
+  "securityPlanFile": ".copilot-tracking/security-plans/hve-dms-implementation/security-plan.md",
+  "currentPhase": 1,
+  "entryMode": "capture",
+  "disclaimerShownAt": "2026-12-10T08:25:02Z",
+  "noticeLog": [
+    {
+      "noticeType": "session-start-disclaimer",
+      "shownAt": "2026-12-10T08:25:02Z",
+      "source": ".github/skills/shared/disclaimer-language/SKILL.md"
+    }
+  ],
+  "phaseGates": {
+    "phase1": { "gate": "hard", "confirmedAt": null },
+    "phase2": { "gate": "summary-and-advance" },
+    "phase3": { "gate": "summary-and-advance" },
+    "phase4": { "gate": "hard", "confirmedAt": null },
+    "phase5": { "gate": "summary-and-advance" },
+    "phase6": { "gate": "hard", "confirmedAt": null }
+  },
+  "bucketsCompleted": [],
+  "standardsMapped": [],
+  "riskSurfaceStarted": false,
+  "handoffGenerated": { "ado": false, "github": false },
+  "context": {
+    "techStack": ["Microsoft 365", "SharePoint", "Copilot Studio candidate", "declarative Microsoft 365 Copilot agent candidate"],
+    "deploymentModel": "Proposed test environment; user says no test tenant or deployment exists yet.",
+    "dataClassification": "Unconfirmed; source sensitivity and label matrix pending",
+    "complianceTargets": []
+  },
+  "referencesProcessed": [],
+  "nextActions": [
+    "Keep Phase 1 scoping open at user request; obtain explicit Phase 1 scope confirmation before Phase 2.",
+    "Resolve missing scripts/linting/schemas/security-state.schema.json before schema validation.",
+    "Map security risks and deployment follow-up to implementation phases after applicable security planning gates.",
+    "Recommend RAI Planner after security planning, accounting for the existing draft RAI plan."
+  ],
+  "userPreferences": {
+    "autonomyTier": "partial",
+    "diagramStyle": "mermaid",
+    "includeOptionalArtifacts": { "artifactSigning": false }
+  },
+  "signingRequested": false,
+  "signingManifestPath": null,
+  "raiEnabled": true,
+  "raiScope": "delegated",
+  "raiTier": "basic",
+  "raiRecommendationShown": false,
+  "raiPlannerDispatched": false,
+  "aiComponents": ["Microsoft 365 AI agent", "document-grounded retrieval"],
+  "dataClassificationScheme": "public taxonomy",
+  "overlayConfigPath": null,
+  "completenessReview": { "status": "INCOMPLETE", "gaps": ["Scoping and threat analysis not yet completed."] }
+}

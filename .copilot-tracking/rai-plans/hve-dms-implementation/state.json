@@ -1,0 +1,285 @@
+{
+  "projectSlug": "hve-dms-implementation",
+  "raiPlanFile": ".copilot-tracking/rai-plans/hve-dms-implementation/rai-plan.md",
+  "currentPhase": 6,
+  "entryMode": "from-prd",
+  "preflight": {
+    "templates": [],
+    "assessmentContentFile": null
+  },
+  "disclaimerShownAt": "2026-12-10T06:16:42Z",
+  "noticeLog": [
+    {
+      "noticeType": "session-start-disclaimer",
+      "shownAt": "2026-12-10T06:16:42Z",
+      "source": ".github/skills/shared/disclaimer-language/SKILL.md#RAI-Planning",
+      "details": {
+        "phase": 1,
+        "reason": "new-rai-planning-session"
+      }
+    },
+    {
+      "noticeType": "framework-attribution",
+      "shownAt": "2026-12-10T06:16:42Z",
+      "source": ".github/skills/project-planning/rai-planner/references/rai-identity.md#Framework-Attribution",
+      "details": {
+        "frameworkId": "nist-ai-rmf",
+        "frameworkVersion": "1.0"
+      }
+    },
+    {
+      "noticeType": "professional-review-reminder",
+      "shownAt": "2026-12-10T06:44:00Z",
+      "source": ".github/skills/shared/disclaimer-language/SKILL.md#RAI-Planning",
+      "details": {
+        "phase": 4,
+        "reason": "user-requested-security-or-rai-review-pause"
+      }
+    },
+    {
+      "noticeType": "sanitization",
+      "shownAt": "2026-12-10T06:50:00Z",
+      "source": ".github/skills/shared/backlog-templates/SKILL.md",
+      "details": {
+        "artifactPath": ".copilot-tracking/rai-plans/hve-dms-implementation/ado-backlog-handoff.md",
+        "rules": ["remove-internal-tracking-paths", "remove-absolute-paths", "remove-state-json-pointers", "preserve-standards-identifiers", "remove-secrets-and-pii"]
+      }
+    },
+    {
+      "noticeType": "sanitization",
+      "shownAt": "2026-12-10T06:50:00Z",
+      "source": ".github/skills/shared/backlog-templates/SKILL.md",
+      "details": {
+        "artifactPath": ".copilot-tracking/rai-plans/hve-dms-implementation/github-backlog-handoff.md",
+        "rules": ["remove-internal-tracking-paths", "remove-absolute-paths", "remove-state-json-pointers", "preserve-standards-identifiers", "remove-secrets-and-pii"]
+      }
+    },
+    {
+      "noticeType": "handoff-disclaimer",
+      "shownAt": "2026-12-10T06:50:00Z",
+      "source": ".github/skills/shared/disclaimer-language/SKILL.md#RAI-Planning",
+      "details": {
+        "artifactPath": ".copilot-tracking/rai-plans/hve-dms-implementation/ado-backlog-handoff.md"
+      }
+    },
+    {
+      "noticeType": "handoff-disclaimer",
+      "shownAt": "2026-12-10T06:50:00Z",
+      "source": ".github/skills/shared/disclaimer-language/SKILL.md#RAI-Planning",
+      "details": {
+        "artifactPath": ".copilot-tracking/rai-plans/hve-dms-implementation/github-backlog-handoff.md"
+      }
+    },
+    {
+      "noticeType": "professional-review-reminder",
+      "shownAt": "2026-12-10T06:52:00Z",
+      "source": ".github/skills/shared/disclaimer-language/SKILL.md#RAI-Planning",
+      "details": {
+        "phase": 6,
+        "reason": "approved-draft-handoff-completion"
+      }
+    }
+  ],
+  "securityPlanRef": null,
+  "assessmentDepth": "comprehensive",
+  "standardsMapped": true,
+  "securityModelAnalysisStarted": true,
+  "raiThreatCount": 10,
+  "impactAssessmentGenerated": true,
+  "evidenceRegisterComplete": true,
+  "handoffGenerated": {
+    "ado": true,
+    "github": true
+  },
+  "phaseGates": {
+    "phase1": {
+      "gate": "summary-and-advance"
+    },
+    "phase2": {
+      "gate": "hard",
+      "confirmedAt": "2026-12-10T06:25:00Z"
+    },
+    "phase3": {
+      "gate": "hard",
+      "confirmedAt": "2026-12-10T06:35:00Z"
+    },
+    "phase4": {
+      "gate": "summary-and-advance"
+    },
+    "phase5": {
+      "gate": "summary-and-advance"
+    },
+    "phase6": {
+      "gate": "hard",
+      "confirmedAt": "2026-12-10T06:52:00Z"
+    }
+  },
+  "gateResults": {
+    "prohibitedUsesGate": {
+      "status": "passed-with-exclusion",
+      "sourceFrameworks": ["NIST AI RMF 1.0"],
+      "notes": "The restricted workflow is returning or summarizing restricted or recipient-inaccessible content. The assessed Wave 1 use excludes that behavior; failure to preserve the exclusion requires stopping or rollback. The user selected human review as the disposition."
+    }
+  },
+  "riskClassification": {
+    "framework": {
+      "id": "nist-ai-rmf",
+      "name": "NIST AI Risk Management Framework",
+      "version": "1.0",
+      "source": ".github/skills/rai/rai-standards/SKILL.md",
+      "replaceDefaultIndicators": false,
+      "replaceDefaultFramework": false
+    },
+    "indicators": {
+      "safety_reliability": {
+        "method": "binary",
+        "nistSource": ["MS-2.5", "MS-2.6"],
+        "activated": true,
+        "observation": "Incorrect, stale, contradictory, or unavailable source evidence can influence a client-delivery handoff and may support consequential work.",
+        "result": "activate"
+      },
+      "rights_fairness_privacy": {
+        "method": "categorical",
+        "nistSource": ["MS-2.8", "MS-2.10", "MS-2.11"],
+        "activated": true,
+        "observation": "Permission-trimmed retrieval, recipient-access differences, title leakage, telemetry handling, and unequal metadata quality create privacy and fairness exposure.",
+        "result": "elevated"
+      },
+      "security_explainability": {
+        "method": "continuous",
+        "nistSource": ["MS-2.7", "MS-2.9"],
+        "activated": true,
+        "observation": "Document content may contain prompt-injection attempts; users may confuse citation with approval authority; resilience and uncertainty communication require explicit controls.",
+        "result": 3
+      }
+    },
+    "activatedCount": 3,
+    "riskScore": 3,
+    "suggestedDepthTier": "comprehensive"
+  },
+  "runningObservations": [
+    {
+      "phase": 1,
+      "observation": "The assistant can help users find documents, but a citation or Approved label may be mistaken for proof that the source is appropriate for the intended handoff when metadata is stale, contradictory, or incomplete.",
+      "flagLevel": "concern"
+    },
+    {
+      "phase": 1,
+      "observation": "The system retrieves documents in the signed-in user's context. A recipient may have different access, so sender-visible approval or citation evidence must not imply recipient authorization.",
+      "flagLevel": "concern"
+    },
+    {
+      "phase": 1,
+      "observation": "The system ingests document content and may encounter embedded instructions. This creates prompt-injection exposure unless retrieved content is treated only as data and source authority remains separate from instructions.",
+      "flagLevel": "concern"
+    },
+    {
+      "phase": 1,
+      "observation": "The proposed internal-only scope, named source boundaries, permission-aware retrieval, citations, no-answer behavior, and human handoff are mitigating signals. Formal risk classification remains pending in Phase 2.",
+      "flagLevel": "noted"
+    },
+    {
+      "phase": 4,
+      "observation": "The user requested a pause for Security or Responsible AI specialist review after the AI STRIDE threat summary. Phase 5 is not authorized to proceed until review input is supplied or the user resumes.",
+      "flagLevel": "noted"
+    },
+    {
+      "phase": 4,
+      "observation": "The user confirmed that specialist review was completed and instructed continuation. No per-threat revisions or reviewer evidence were supplied, so the current T-RAI-001 through T-RAI-010 scope is accepted for planning only and remains unverified implementation evidence.",
+      "flagLevel": "noted"
+    }
+  ],
+  "principleTracker": {
+    "validReliable": {
+      "suggestedStatus": "partially-covered",
+      "mappedInPhase3": true,
+      "threatsIdentified": 4,
+      "controlsEvaluated": 4,
+      "nistSubcat": "MS-2.5",
+      "openObservations": ["Approval metadata and ranking reliability remain unvalidated."]
+    },
+    "safe": {
+      "suggestedStatus": "partially-covered",
+      "mappedInPhase3": true,
+      "threatsIdentified": 4,
+      "controlsEvaluated": 4,
+      "nistSubcat": "MS-2.6",
+      "openObservations": ["No Answer and human handoff behavior require validation."]
+    },
+    "secureResilient": {
+      "suggestedStatus": "partially-covered",
+      "mappedInPhase3": true,
+      "threatsIdentified": 3,
+      "controlsEvaluated": 3,
+      "nistSubcat": "MS-2.7",
+      "openObservations": ["Prompt injection, stale metadata, permission mismatch, and service failure require modeling."]
+    },
+    "accountableTransparent": {
+      "suggestedStatus": "partially-covered",
+      "mappedInPhase3": true,
+      "threatsIdentified": 4,
+      "controlsEvaluated": 4,
+      "nistSubcat": "MS-2.8",
+      "openObservations": ["Ownership, audit, AI disclosure, and correction accountability are not yet confirmed."]
+    },
+    "explainableInterpretable": {
+      "suggestedStatus": "partially-covered",
+      "mappedInPhase3": true,
+      "threatsIdentified": 2,
+      "controlsEvaluated": 2,
+      "nistSubcat": "MS-2.9",
+      "openObservations": ["The experience must distinguish citation, source currency, and approval authority."]
+    },
+    "privacyEnhanced": {
+      "suggestedStatus": "partially-covered",
+      "mappedInPhase3": true,
+      "threatsIdentified": 3,
+      "controlsEvaluated": 3,
+      "nistSubcat": "MS-2.10",
+      "openObservations": ["Recipient authorization, telemetry content, and title leakage require assessment."]
+    },
+    "fairBiasManaged": {
+      "suggestedStatus": "partially-covered",
+      "mappedInPhase3": true,
+      "threatsIdentified": 1,
+      "controlsEvaluated": 1,
+      "nistSubcat": "MS-2.11",
+      "openObservations": ["Unequal content metadata quality may systematically disadvantage some departments or user groups."]
+    }
+  },
+  "referencesProcessed": [],
+  "nextActions": [
+    "Use the approved draft handoffs only after a separate tracker destination, owner, hierarchy, and mutation approval are confirmed.",
+    "Record the missing per-threat specialist evidence if detailed review notes become available.",
+    "Review the Phase 5 control-surface catalog, evidence register, tradeoffs, and work-item seeds.",
+    "Assign accountable owners and evidence paths for control gaps before Phase 6 handoff.",
+    "Record per-threat specialist disposition evidence if detailed review notes become available.",
+    "Supply the exact CIS Level 2 benchmark, version, scope, and accountable control owner before claiming CIS compliance alignment.",
+    "Keep Mural seeding inactive until a registry-resolved destination, facilitator action intent, and explicit payload confirmation are available.",
+    "Link AI-specific security findings into a Security Planner session when the corresponding security-plan owner is available."
+  ],
+  "mural": {
+    "requested": true,
+    "mode": "facilitator",
+    "workspace": null,
+    "room": null,
+    "sourceMural": null,
+    "workingMuralId": null,
+    "seededAt": null,
+    "destinationReady": false,
+    "action": "pending-destination-and-classification"
+  },
+  "signingRequested": true,
+  "signingManifestPath": ".copilot-tracking/rai-plans/hve-dms-implementation/artifact-manifest.json",
+  "userPreferences": {
+    "autonomyTier": "partial",
+    "outputDetailLevel": "standard",
+    "targetSystem": "both",
+    "audienceProfile": "mixed",
+    "includeOptionalArtifacts": {
+      "transparencyNote": true,
+      "monitoringSummary": true,
+      "artifactSigning": false
+    }
+  }
+}

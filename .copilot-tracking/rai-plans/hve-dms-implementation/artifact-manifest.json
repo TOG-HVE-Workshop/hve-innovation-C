@@ -1,0 +1,29 @@
+{
+  "projectSlug": "hve-dms-implementation",
+  "generatedAt": "2026-12-10T06:52:00Z",
+  "algorithm": "SHA-256",
+  "signature": null,
+  "artifacts": [
+    {
+      "path": ".copilot-tracking/rai-plans/hve-dms-implementation/rai-plan.md",
+      "sha256": "07cc1c667c53942b84879e2a56fe6903104259cb1f050fd784e47ada2a89b701",
+      "bytes": 39691
+    },
+    {
+      "path": ".copilot-tracking/rai-plans/hve-dms-implementation/state.json",
+      "sha256": "b9450081d4596cf17aff9f2f919f53570f1ede313f322cd4376fac703619d808",
+      "bytes": 11711
+    },
+    {
+      "path": ".copilot-tracking/rai-plans/hve-dms-implementation/ado-backlog-handoff.md",
+      "sha256": "344da5d55bccf9e68943bfd1e529c37f7524b80c9f3464b5700f1391d4430227",
+      "bytes": 4265
+    },
+    {
+      "path": ".copilot-tracking/rai-plans/hve-dms-implementation/github-backlog-handoff.md",
+      "sha256": "b92d9f9e31b8059538b9add0050934c374690a7406e2927606272742f45f31f3",
+      "bytes": 9010
+    }
+  ],
+  "notes": "Generated locally because the repository's declared signing script and scripts directory are absent from this checkout. No cosign signature was requested or attempted."
+}

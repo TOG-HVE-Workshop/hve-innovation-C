@@ -1,0 +1,1027 @@
+{
+  "project": {
+    "slug": "hve-dms-implementation",
+    "name": "HVE DMS Implementation",
+    "entryMode": "from-rai-plan",
+    "surfaces": [
+      "web",
+      "desktop",
+      "documents"
+    ],
+    "channels": [
+      "Microsoft Teams agent or experience",
+      "Microsoft 365 Copilot experience",
+      "Outlook integration",
+      "SharePoint document pages"
+    ],
+    "surfaceCandidates": [
+      {
+        "type": "desktop",
+        "name": "Microsoft Teams agent or Copilot Studio experience",
+        "states": ["default", "focus", "open", "error", "empty"],
+        "source": ".copilot-tracking/prd-sessions/hve-dms-implementation-prd.md",
+        "status": "unconfirmed"
+      },
+      {
+        "type": "web",
+        "name": "Microsoft 365 Copilot experience",
+        "states": ["default", "focus", "open", "error", "empty"],
+        "source": ".copilot-tracking/rai-plans/hve-dms-implementation/rai-plan.md",
+        "status": "unconfirmed"
+      },
+      {
+        "type": "web",
+        "name": "Knowledge Hub or custom hub cards",
+        "states": ["default", "focus", "open", "error", "empty"],
+        "source": ".copilot-tracking/prd-sessions/hve-dms-implementation-prd.md",
+        "status": "unconfirmed"
+      },
+      {
+        "type": "desktop",
+        "name": "Outlook extension or message-context integration",
+        "states": ["default", "focus", "open", "error", "empty"],
+        "source": ".copilot-tracking/ux-artifacts/hve-dms-implementation/find-approved-delivery-template/map-journey.md",
+        "status": "assumption-unconfirmed"
+      }
+    ],
+    "audiences": [
+      "Project Managers preparing or handing off client-delivery artifacts",
+      "Presales Consultants reusing approved client material",
+      "New Hires finding role-relevant policies and starter documents",
+      "Records and Compliance Coordinators reviewing ownership, metadata, and correction",
+      "Delivery recipients evaluating source authority and recipient access",
+      "Microsoft 365 administrators operating approved access and publication controls"
+    ],
+    "regulatoryDrivers": [
+      {
+        "id": "unknown",
+        "status": "unconfirmed",
+        "owner": "Accessibility and Compliance",
+        "notes": "Section 508, EAA, UK EqA, AODA, and contract-specific drivers require confirmation."
+      }
+    ],
+    "existingAccessibilityPosture": {
+      "commitments": [
+        "WCAG 2.2 AA proposed for custom cards and hub pages",
+        "Keyboard-operable Open, feedback, Helpful, Not helpful, and Report actions proposed",
+        "Assistive-technology announcement behavior proposed",
+        "Plain English, descriptive links, and image alternatives proposed"
+      ],
+      "priorAudits": [],
+      "openIssues": [],
+      "source": ".copilot-tracking/prd-sessions/hve-dms-implementation-prd.md",
+      "userConfirmation": "No prior audit or conformance report is available. PRD NFR-015 through NFR-017 and AC-008 are the only current accessibility requirements; no runtime or assistive-technology evidence exists."
+    },
+    "aiGeneratedSurfaces": true,
+    "aiGeneratedUiNotes": [
+      "Generated grounded responses and no-answer messages",
+      "Generated or assembled source cards and trust metadata",
+      "Cross-channel rendering in Copilot, Teams, Outlook, or hub surfaces remains undecided"
+    ]
+  },
+  "phase": "backlog-handoff",
+  "frameworkSelections": {
+    "wcag-22": {
+      "enabled": true,
+      "version": "2.2",
+      "level": "AA"
+    },
+    "aria-apg": {
+      "enabled": false,
+      "version": "Current ARIA APG",
+      "disabled": true,
+      "disabledReason": "All planned interaction contracts are currently expected to remain owned by the upstream Microsoft host, with no project-authored custom interaction patterns. Reopen this selection if any custom card, dialog, menu, live region, or focus behavior is introduced.",
+      "disabledAtPhase": "framework-selection"
+    },
+    "coga": {
+      "enabled": true,
+      "version": "COGA guidance"
+    },
+    "section-508": {
+      "enabled": true,
+      "version": "Revised Section 508"
+    },
+    "en-301-549": {
+      "enabled": false,
+      "version": "Unconfirmed",
+      "disabled": true,
+      "disabledReason": "European market and EAA applicability are unknown; re-open selection if regulatory discovery identifies EU or EAA scope.",
+      "disabledAtPhase": "framework-selection"
+    }
+  },
+  "controlMappings": [
+    {
+      "frameworkId": "wcag-22",
+      "controlId": "1.1.1",
+      "surfaces": ["Teams agent or experience", "Microsoft 365 Copilot experience", "Outlook integration", "SharePoint document pages"],
+      "status": "pending",
+      "notes": "Meaningful icons, status imagery, and generated thumbnails require purpose-equivalent text alternatives."
+    },
+    {
+      "frameworkId": "wcag-22",
+      "controlId": "1.3.1",
+      "surfaces": ["Teams agent or experience", "Microsoft 365 Copilot experience", "Outlook integration", "SharePoint document pages"],
+      "status": "pending",
+      "notes": "PRD requires announced source metadata, but generated cards and response structure need an accessibility-tree test."
+    },
+    {
+      "frameworkId": "wcag-22",
+      "controlId": "1.3.2",
+      "surfaces": ["Teams agent or experience", "Microsoft 365 Copilot experience", "Outlook integration", "SharePoint document pages"],
+      "status": "pending",
+      "notes": "Citation, status, owner, review date, sensitivity, actions, and human handoff must remain meaningful in non-visual order."
+    },
+    {
+      "frameworkId": "wcag-22",
+      "controlId": "1.3.3",
+      "surfaces": ["Teams agent or experience", "Microsoft 365 Copilot experience", "Outlook integration", "SharePoint document pages"],
+      "status": "pending",
+      "notes": "Instructions cannot depend on position, color, or references such as 'the card on the right'."
+    },
+    {
+      "frameworkId": "wcag-22",
+      "controlId": "1.4.1",
+      "surfaces": ["Teams agent or experience", "Microsoft 365 Copilot experience", "Outlook integration", "SharePoint document pages"],
+      "status": "pending",
+      "notes": "PRD requires text status labels, but every Approved, warning, error, and no-result state needs text confirmation."
+    },
+    {
+      "frameworkId": "wcag-22",
+      "controlId": "1.4.3",
+      "surfaces": ["Teams agent or experience", "Microsoft 365 Copilot experience", "Outlook integration", "SharePoint document pages"],
+      "status": "pending",
+      "notes": "Generated cards, action labels, inline uncertainty, links, and help text need rendered contrast evidence."
+    },
+    {
+      "frameworkId": "wcag-22",
+      "controlId": "1.4.4",
+      "surfaces": ["Teams agent or experience", "Microsoft 365 Copilot experience", "Outlook integration", "SharePoint document pages"],
+      "status": "pending",
+      "notes": "Test all task states at 200 percent browser zoom."
+    },
+    {
+      "frameworkId": "wcag-22",
+      "controlId": "1.4.10",
+      "surfaces": ["Teams agent or experience", "Microsoft 365 Copilot experience", "Outlook integration", "SharePoint document pages"],
+      "status": "pending",
+      "notes": "Test source cards, actions, and recovery messaging at narrow reflow without loss of content or function."
+    },
+    {
+      "frameworkId": "wcag-22",
+      "controlId": "1.4.11",
+      "surfaces": ["Teams agent or experience", "Microsoft 365 Copilot experience", "Outlook integration", "SharePoint document pages"],
+      "status": "pending",
+      "notes": "Focused controls, card boundaries, action icons, and selected states need non-text contrast verification."
+    },
+    {
+      "frameworkId": "wcag-22",
+      "controlId": "1.4.12",
+      "surfaces": ["Teams agent or experience", "Microsoft 365 Copilot experience", "Outlook integration", "SharePoint document pages"],
+      "status": "pending",
+      "notes": "Trust metadata and action layouts must remain usable under approved text-spacing overrides."
+    },
+    {
+      "frameworkId": "wcag-22",
+      "controlId": "2.1.1",
+      "surfaces": ["Teams agent or experience", "Microsoft 365 Copilot experience", "Outlook integration", "SharePoint document pages"],
+      "status": "partial",
+      "notes": "PRD commits to keyboard operation, but query, source cards, Open, feedback, Report, Helpful, Not helpful, and handoff require end-to-end interaction evidence."
+    },
+    {
+      "frameworkId": "wcag-22",
+      "controlId": "2.1.2",
+      "surfaces": ["Teams agent or experience", "Microsoft 365 Copilot experience", "Outlook integration", "SharePoint document pages"],
+      "status": "pending",
+      "notes": "Source cards, dialogs, menus, and response actions must not trap focus."
+    },
+    {
+      "frameworkId": "wcag-22",
+      "controlId": "2.4.3",
+      "surfaces": ["Teams agent or experience", "Microsoft 365 Copilot experience", "Outlook integration", "SharePoint document pages"],
+      "status": "pending",
+      "notes": "Focus order must follow query, result, citation, metadata, actions, and handoff sequence."
+    },
+    {
+      "frameworkId": "wcag-22",
+      "controlId": "2.4.4",
+      "surfaces": ["Teams agent or experience", "Microsoft 365 Copilot experience", "Outlook integration", "SharePoint document pages"],
+      "status": "pending",
+      "notes": "Source and recovery link purpose must identify the document or destination, not use generic 'click here'."
+    },
+    {
+      "frameworkId": "wcag-22",
+      "controlId": "2.4.6",
+      "surfaces": ["Teams agent or experience", "Microsoft 365 Copilot experience", "Outlook integration", "SharePoint document pages"],
+      "status": "pending",
+      "notes": "Result, citation, uncertainty, recovery, and feedback sections need descriptive headings and labels."
+    },
+    {
+      "frameworkId": "wcag-22",
+      "controlId": "2.4.7",
+      "surfaces": ["Teams agent or experience", "Microsoft 365 Copilot experience", "Outlook integration", "SharePoint document pages"],
+      "status": "pending",
+      "notes": "Visible focus is required for all authored or exposed task controls and links."
+    },
+    {
+      "frameworkId": "wcag-22",
+      "controlId": "2.4.11",
+      "surfaces": ["Teams agent or experience", "Microsoft 365 Copilot experience", "Outlook integration", "SharePoint document pages"],
+      "status": "pending",
+      "notes": "Sticky headers, cards, composer elements, or side panes must not obscure focused controls."
+    },
+    {
+      "frameworkId": "wcag-22",
+      "controlId": "2.5.3",
+      "surfaces": ["Teams agent or experience", "Microsoft 365 Copilot experience", "Outlook integration", "SharePoint document pages"],
+      "status": "pending",
+      "notes": "Accessible names must contain visible labels for Open, feedback, Helpful, Not helpful, Report, and handoff actions."
+    },
+    {
+      "frameworkId": "wcag-22",
+      "controlId": "2.5.8",
+      "surfaces": ["Teams agent or experience", "Microsoft 365 Copilot experience", "Outlook integration", "SharePoint document pages"],
+      "status": "pending",
+      "notes": "Action and link targets must meet the selected target-size baseline or an applicable equivalent."
+    },
+    {
+      "frameworkId": "wcag-22",
+      "controlId": "3.1.1",
+      "surfaces": ["Teams agent or experience", "Microsoft 365 Copilot experience", "Outlook integration", "SharePoint document pages"],
+      "status": "pending",
+      "notes": "The host and authored surfaces must identify language for responses and interface text."
+    },
+    {
+      "frameworkId": "wcag-22",
+      "controlId": "3.2.1",
+      "surfaces": ["Teams agent or experience", "Microsoft 365 Copilot experience", "Outlook integration", "SharePoint document pages"],
+      "status": "pending",
+      "notes": "Focusing a card or field must not trigger an unexpected context change."
+    },
+    {
+      "frameworkId": "wcag-22",
+      "controlId": "3.2.2",
+      "surfaces": ["Teams agent or experience", "Microsoft 365 Copilot experience", "Outlook integration", "SharePoint document pages"],
+      "status": "pending",
+      "notes": "Changing filters, feedback choices, or report fields must not unexpectedly navigate or submit."
+    },
+    {
+      "frameworkId": "wcag-22",
+      "controlId": "3.2.3",
+      "surfaces": ["Teams agent or experience", "Microsoft 365 Copilot experience", "Outlook integration", "SharePoint document pages"],
+      "status": "pending",
+      "notes": "Repeated actions and navigation must remain consistently located and ordered across all approved surfaces."
+    },
+    {
+      "frameworkId": "wcag-22",
+      "controlId": "3.2.4",
+      "surfaces": ["Teams agent or experience", "Microsoft 365 Copilot experience", "Outlook integration", "SharePoint document pages"],
+      "status": "pending",
+      "notes": "Open, feedback, report, Helpful, Not helpful, and human-handoff controls must be identified consistently."
+    },
+    {
+      "frameworkId": "wcag-22",
+      "controlId": "3.3.1",
+      "surfaces": ["Teams agent or experience", "Microsoft 365 Copilot experience", "Outlook integration", "SharePoint document pages"],
+      "status": "pending",
+      "notes": "No-result, permission, service, report, and metadata errors require explicit text identification."
+    },
+    {
+      "frameworkId": "wcag-22",
+      "controlId": "3.3.2",
+      "surfaces": ["Teams agent or experience", "Microsoft 365 Copilot experience", "Outlook integration", "SharePoint document pages"],
+      "status": "pending",
+      "notes": "Query, report, and any handoff inputs require persistent labels and instructions."
+    },
+    {
+      "frameworkId": "wcag-22",
+      "controlId": "3.3.3",
+      "surfaces": ["Teams agent or experience", "Microsoft 365 Copilot experience", "Outlook integration", "SharePoint document pages"],
+      "status": "pending",
+      "notes": "Errors and uncertainty must explain a safe next action without exposing restricted content."
+    },
+    {
+      "frameworkId": "wcag-22",
+      "controlId": "4.1.2",
+      "surfaces": ["Teams agent or experience", "Microsoft 365 Copilot experience", "Outlook integration", "SharePoint document pages"],
+      "status": "partial",
+      "notes": "PRD requires announced actions, but names, roles, values, expanded state, and source-card relationships need accessibility-tree and AT evidence."
+    },
+    {
+      "frameworkId": "wcag-22",
+      "controlId": "4.1.3",
+      "surfaces": ["Teams agent or experience", "Microsoft 365 Copilot experience", "Outlook integration", "SharePoint document pages"],
+      "status": "partial",
+      "notes": "Generated answer completion, no-result, report confirmation, loading, and error states require appropriate status announcements without disruptive repetition."
+    },
+    {
+      "frameworkId": "coga",
+      "controlId": "1.1",
+      "surfaces": ["Teams agent or experience", "Microsoft 365 Copilot experience", "Outlook integration", "SharePoint document pages"],
+      "status": "pending",
+      "notes": "Make the purpose of the response and each card clear before detailed metadata."
+    },
+    {
+      "frameworkId": "coga",
+      "controlId": "1.4",
+      "surfaces": ["Teams agent or experience", "Microsoft 365 Copilot experience", "Outlook integration", "SharePoint document pages"],
+      "status": "pending",
+      "notes": "Present query, answer, source, verification, handoff, and recovery as clear task steps."
+    },
+    {
+      "frameworkId": "coga",
+      "controlId": "1.5",
+      "surfaces": ["Teams agent or experience", "Microsoft 365 Copilot experience", "Outlook integration", "SharePoint document pages"],
+      "status": "pending",
+      "notes": "Action labels must say what they do and not rely on icons or adjacent context alone."
+    },
+    {
+      "frameworkId": "coga",
+      "controlId": "2.1",
+      "surfaces": ["Teams agent or experience", "Microsoft 365 Copilot experience", "Outlook integration", "SharePoint document pages"],
+      "status": "pending",
+      "notes": "Make the primary task, source-opening action, and human-handoff route easy to locate."
+    },
+    {
+      "frameworkId": "coga",
+      "controlId": "3.1",
+      "surfaces": ["Teams agent or experience", "Microsoft 365 Copilot experience", "Outlook integration", "SharePoint document pages"],
+      "status": "pending",
+      "notes": "Use plain language for approval, permission, sensitivity, no-answer, and recovery messages."
+    },
+    {
+      "frameworkId": "coga",
+      "controlId": "3.6",
+      "surfaces": ["Teams agent or experience", "Microsoft 365 Copilot experience", "Outlook integration", "SharePoint document pages"],
+      "status": "pending",
+      "notes": "Keep summaries succinct while providing a clear path to source details."
+    },
+    {
+      "frameworkId": "coga",
+      "controlId": "3.11",
+      "surfaces": ["Teams agent or experience", "Microsoft 365 Copilot experience", "Outlook integration", "SharePoint document pages"],
+      "status": "pending",
+      "notes": "Explain terms such as Approved, citation, classification, review date, and no accessible result in user language."
+    },
+    {
+      "frameworkId": "coga",
+      "controlId": "4.2",
+      "surfaces": ["Teams agent or experience", "Microsoft 365 Copilot experience", "Outlook integration", "SharePoint document pages"],
+      "status": "pending",
+      "notes": "Preserve a clear route back from source, report, permission, and handoff states."
+    },
+    {
+      "frameworkId": "coga",
+      "controlId": "4.10",
+      "surfaces": ["Teams agent or experience", "Microsoft 365 Copilot experience", "Outlook integration", "SharePoint document pages"],
+      "status": "pending",
+      "notes": "Every query, report, open, and handoff action needs visible or announced feedback."
+    },
+    {
+      "frameworkId": "coga",
+      "controlId": "4.11",
+      "surfaces": ["Teams agent or experience", "Microsoft 365 Copilot experience", "Outlook integration", "SharePoint document pages"],
+      "status": "pending",
+      "notes": "Warn before risky handoff or sharing actions, distinguish uncertainty, and preserve a safe human recovery path."
+    },
+    {
+      "frameworkId": "section-508",
+      "controlId": "E205.1",
+      "surfaces": ["Microsoft 365 Copilot experience", "Outlook integration", "SharePoint document pages"],
+      "status": "pending",
+      "notes": "Internal electronic content and cloud portal content remain in scope."
+    },
+    {
+      "frameworkId": "section-508",
+      "controlId": "E205.4",
+      "surfaces": ["Microsoft 365 Copilot experience", "Outlook integration", "SharePoint document pages"],
+      "status": "pending",
+      "notes": "The underlying electronic content must meet the incorporated WCAG Level A and AA baseline."
+    },
+    {
+      "frameworkId": "section-508",
+      "controlId": "E205.8",
+      "surfaces": ["Microsoft 365 Copilot experience", "Outlook integration", "SharePoint document pages"],
+      "status": "pending",
+      "notes": "The PRD requires text status labels, but rendered states need verification."
+    },
+    {
+      "frameworkId": "section-508",
+      "controlId": "E205.9",
+      "surfaces": ["Microsoft 365 Copilot experience", "Outlook integration", "SharePoint document pages"],
+      "status": "pending",
+      "notes": "Meaningful images, thumbnails, and document-type icons need equivalent text."
+    },
+    {
+      "frameworkId": "section-508",
+      "controlId": "E207.4",
+      "surfaces": ["Teams agent or experience", "Microsoft 365 Copilot experience", "Outlook integration"],
+      "status": "pending",
+      "notes": "Keyboard operation is proposed; interaction evidence remains missing."
+    },
+    {
+      "frameworkId": "section-508",
+      "controlId": "E207.5",
+      "surfaces": ["Teams agent or experience", "Microsoft 365 Copilot experience", "Outlook integration"],
+      "status": "pending",
+      "notes": "Focus order and visible focus require end-to-end testing across generated response states."
+    },
+    {
+      "frameworkId": "section-508",
+      "controlId": "E207.6",
+      "surfaces": ["Teams agent or experience", "Microsoft 365 Copilot experience", "Outlook integration"],
+      "status": "partial",
+      "notes": "Status, prompts, loading, no-answer, report confirmation, and errors need a tested announcement model."
+    },
+    {
+      "frameworkId": "section-508",
+      "controlId": "E207.7",
+      "surfaces": ["Teams agent or experience", "Microsoft 365 Copilot experience", "Outlook integration"],
+      "status": "pending",
+      "notes": "Software contrast requires rendered verification."
+    },
+    {
+      "frameworkId": "section-508",
+      "controlId": "E207.9",
+      "surfaces": ["Teams agent or experience", "Microsoft 365 Copilot experience", "Outlook integration"],
+      "status": "pending",
+      "notes": "All controls require keyboard operation, consistent identification, and clear interaction behavior."
+    },
+    {
+      "frameworkId": "section-508",
+      "controlId": "E208.2",
+      "surfaces": ["Teams agent or experience", "Microsoft 365 Copilot experience", "Outlook integration", "SharePoint document pages"],
+      "status": "gap",
+      "notes": "No accessible support or human-handoff operating procedure has been evidenced."
+    },
+    {
+      "frameworkId": "section-508",
+      "controlId": "E208.3",
+      "surfaces": ["Teams agent or experience", "Microsoft 365 Copilot experience", "Outlook integration", "SharePoint document pages"],
+      "status": "gap",
+      "notes": "Service-desk or human-handoff support must provide an accessible equivalent path."
+    },
+    {
+      "frameworkId": "section-508",
+      "controlId": "E208.4",
+      "surfaces": ["Teams agent or experience", "Microsoft 365 Copilot experience", "Outlook integration", "SharePoint document pages"],
+      "status": "gap",
+      "notes": "Accessible product, recovery, feedback, and content-governance documentation has not been supplied."
+    }
+  ],
+  "riskClassification": {
+    "tier": "comprehensive",
+    "screeningSignals": [
+      {
+        "id": "A11Y-SIGNAL-001",
+        "signal": "Dynamic AI responses, source cards, no-answer states, and report acknowledgments may create interaction and announcement requirements.",
+        "severityHint": "elevated"
+      },
+      {
+        "id": "A11Y-SIGNAL-002",
+        "signal": "Trust depends on distinguishing approval, status, ownership, review currency, citation, access, and sensitivity without relying on color or dense metadata.",
+        "severityHint": "elevated"
+      },
+      {
+        "id": "A11Y-SIGNAL-003",
+        "signal": "The RAI plan requires human confirmation, uncertainty communication, and a reachable human fallback across channels.",
+        "severityHint": "elevated"
+      },
+      {
+        "id": "A11Y-SIGNAL-004",
+        "signal": "No observed user evidence or real assistive-technology evidence is available.",
+        "severityHint": "gap"
+      },
+      {
+        "id": "A11Y-SIGNAL-005",
+        "signal": "Teams, Microsoft 365 Copilot, Outlook, and SharePoint need route/view and interaction-state mapping; Outlook remains an assumptions-led channel.",
+        "severityHint": "elevated"
+      }
+    ],
+    "escalations": [
+      {
+        "target": "rai-planner",
+        "reason": "AI-generated responses, source cards, no-answer messages, and trust uncertainty are in scope.",
+        "reference": ".copilot-tracking/rai-plans/hve-dms-implementation/rai-plan.md",
+        "status": "linked"
+      },
+      {
+        "target": "coga-blocking-controls",
+        "reason": "Trust, approval, uncertainty, dense metadata, and recovery impose cognitive load and are enabled in framework selection.",
+        "status": "required"
+      }
+    ]
+  },
+  "evidenceRegister": [
+    {
+      "id": "EV-A11Y-001",
+      "evidenceId": "EV-A11Y-001",
+      "type": "test-result",
+      "surface": "desktop",
+      "framework": "wcag-22",
+      "criterion": "2.1.1",
+      "controlReference": "WCAG 2.2 SC 2.1.1 Keyboard",
+      "status": "partial",
+      "owner": "Accessibility and QA",
+      "reviewedAt": "2026-12-10",
+      "sourceUri": ".copilot-tracking/prd-sessions/hve-dms-implementation-prd.md",
+      "notes": "Keyboard operation is a requirement, but no end-to-end interaction evidence exists for query, cards, Open, feedback, Report, Helpful, Not helpful, and human handoff across the four selected surfaces.",
+      "assistiveTechValidated": [],
+      "personaImpact": ["keyboard-only-user", "screen-reader-user", "speech-input-user"],
+      "wcagLevel": "A",
+      "winningMethod": "document-review",
+      "methodAdequacy": "informs",
+      "crossPlannerRefs": [
+        {
+          "planner": "rai-planner",
+          "evidenceId": "EV-010",
+          "relationship": "depends-on"
+        }
+      ]
+    },
+    {
+      "id": "EV-A11Y-002",
+      "evidenceId": "EV-A11Y-002",
+      "type": "test-result",
+      "surface": "web",
+      "framework": "wcag-22",
+      "criterion": "2.4.3",
+      "controlReference": "WCAG 2.2 SC 2.4.3 Focus Order",
+      "status": "pending",
+      "owner": "Accessibility and UX",
+      "reviewedAt": "2026-12-10",
+      "sourceUri": ".copilot-tracking/ux-artifacts/hve-dms-implementation/find-approved-delivery-template/map-journey.md",
+      "notes": "Requires interaction-state testing from query through citation, metadata, actions, source open, report, and recovery.",
+      "assistiveTechValidated": [],
+      "personaImpact": ["keyboard-only-user", "screen-reader-user", "screen-magnification-user"],
+      "wcagLevel": "A",
+      "winningMethod": "probe-keyboard-traversal",
+      "methodAdequacy": "decides"
+    },
+    {
+      "id": "EV-A11Y-003",
+      "evidenceId": "EV-A11Y-003",
+      "type": "test-result",
+      "surface": "desktop",
+      "framework": "wcag-22",
+      "criterion": "4.1.2",
+      "controlReference": "WCAG 2.2 SC 4.1.2 Name, Role, Value",
+      "status": "partial",
+      "owner": "Accessibility and Technical",
+      "reviewedAt": "2026-12-10",
+      "sourceUri": ".copilot-tracking/prd-sessions/hve-dms-implementation-prd.md",
+      "notes": "Announcement requirements exist, but computed names, roles, values, expanded state, and relationships are not evidenced.",
+      "assistiveTechValidated": [],
+      "personaImpact": ["screen-reader-user", "speech-input-user"],
+      "wcagLevel": "A",
+      "winningMethod": "manual-at",
+      "methodAdequacy": "decides"
+    },
+    {
+      "id": "EV-A11Y-004",
+      "evidenceId": "EV-A11Y-004",
+      "type": "test-result",
+      "surface": "desktop",
+      "framework": "wcag-22",
+      "criterion": "4.1.3",
+      "controlReference": "WCAG 2.2 SC 4.1.3 Status Messages",
+      "status": "partial",
+      "owner": "Accessibility and Agent owner",
+      "reviewedAt": "2026-12-10",
+      "sourceUri": ".copilot-tracking/rai-plans/hve-dms-implementation/rai-plan.md",
+      "notes": "Generated-answer completion, loading, no-result, report confirmation, and error states require tested announcements without duplicate or disruptive speech.",
+      "assistiveTechValidated": [],
+      "personaImpact": ["screen-reader-user", "keyboard-only-user", "reduced-memory-user"],
+      "wcagLevel": "AA",
+      "winningMethod": "manual-at",
+      "methodAdequacy": "decides"
+    },
+    {
+      "id": "EV-A11Y-005",
+      "evidenceId": "EV-A11Y-005",
+      "type": "test-result",
+      "surface": "web",
+      "framework": "wcag-22",
+      "criterion": "1.4.10",
+      "controlReference": "WCAG 2.2 SC 1.4.10 Reflow",
+      "status": "pending",
+      "owner": "Accessibility and Frontend",
+      "reviewedAt": "2026-12-10",
+      "sourceUri": ".copilot-tracking/prd-sessions/hve-dms-implementation-prd.md",
+      "notes": "Run the route at narrow reflow across source cards, metadata, actions, error, and empty states.",
+      "assistiveTechValidated": [],
+      "personaImpact": ["screen-magnification-user", "low-vision-user", "reflow-user"],
+      "wcagLevel": "AA",
+      "winningMethod": "probe-reflow-resize",
+      "methodAdequacy": "decides"
+    },
+    {
+      "id": "EV-A11Y-006",
+      "evidenceId": "EV-A11Y-006",
+      "type": "test-result",
+      "surface": "web",
+      "framework": "wcag-22",
+      "criterion": "1.4.3",
+      "controlReference": "WCAG 2.2 SC 1.4.3 Contrast Minimum",
+      "status": "pending",
+      "owner": "Accessibility and Design",
+      "reviewedAt": "2026-12-10",
+      "sourceUri": ".copilot-tracking/prd-sessions/hve-dms-implementation-prd.md",
+      "notes": "Rendered evidence is required for result text, citations, uncertainty, links, controls, and host themes.",
+      "assistiveTechValidated": [],
+      "personaImpact": ["low-vision-user", "high-contrast-user", "color-independent-user"],
+      "wcagLevel": "AA",
+      "winningMethod": "probe-contrast",
+      "methodAdequacy": "decides"
+    },
+    {
+      "id": "EV-A11Y-007",
+      "evidenceId": "EV-A11Y-007",
+      "type": "test-result",
+      "surface": "web",
+      "framework": "coga",
+      "criterion": "3.1,3.6,3.11",
+      "controlReference": "COGA clear meaning, succinct text, and explained implied content",
+      "status": "gap",
+      "owner": "UX and Accessibility",
+      "reviewedAt": "2026-12-10",
+      "sourceUri": ".copilot-tracking/rai-plans/hve-dms-implementation/rai-plan.md",
+      "notes": "No representative-user evidence confirms that Approved, citation, access, sensitivity, uncertainty, and human handoff are understood without specialist vocabulary.",
+      "assistiveTechValidated": [],
+      "personaImpact": ["reduced-memory-user", "limited-reading-confidence-user", "new-hire-user"],
+      "wcagLevel": "N/A",
+      "winningMethod": "manual-cognitive-review",
+      "methodAdequacy": "decides"
+    },
+    {
+      "id": "EV-A11Y-008",
+      "evidenceId": "EV-A11Y-008",
+      "type": "document",
+      "surface": "desktop",
+      "framework": "section-508",
+      "criterion": "E208.2,E208.3,E208.4",
+      "controlReference": "Section 508 support services and accessible documentation",
+      "status": "gap",
+      "owner": "Operations and Accessibility",
+      "reviewedAt": "2026-12-10",
+      "sourceUri": ".copilot-tracking/prd-sessions/hve-dms-implementation-prd.md",
+      "notes": "No accessible recovery, service-desk, feedback, user-help, or operating documentation evidence has been supplied.",
+      "assistiveTechValidated": [],
+      "personaImpact": ["screen-reader-user", "keyboard-only-user", "reduced-memory-user", "speech-input-user"],
+      "wcagLevel": "N/A",
+      "winningMethod": "qualified-human-document-review",
+      "methodAdequacy": "decides"
+    },
+    {
+      "id": "EV-A11Y-009",
+      "evidenceId": "EV-A11Y-009",
+      "type": "test-result",
+      "surface": "desktop",
+      "framework": "section-508",
+      "criterion": "E207.6",
+      "controlReference": "Section 508 status, prompts, and results",
+      "status": "partial",
+      "owner": "Accessibility and Agent owner",
+      "reviewedAt": "2026-12-10",
+      "sourceUri": ".copilot-tracking/prd-sessions/hve-dms-implementation-prd.md",
+      "notes": "Status-message requirements exist, but generated loading, answer, no-result, permission, report, and error announcements are not verified.",
+      "assistiveTechValidated": [],
+      "personaImpact": ["screen-reader-user", "keyboard-only-user", "reduced-memory-user"],
+      "wcagLevel": "AA",
+      "winningMethod": "manual-at",
+      "methodAdequacy": "decides"
+    },
+    {
+      "id": "EV-A11Y-010",
+      "evidenceId": "EV-A11Y-010",
+      "type": "test-result",
+      "surface": "documents",
+      "framework": "section-508",
+      "criterion": "E205.3,E205.9,E205.10",
+      "controlReference": "Section 508 documents, alternative text, and table structure",
+      "status": "pending",
+      "owner": "Content owners and Accessibility",
+      "reviewedAt": "2026-12-10",
+      "sourceUri": ".copilot-tracking/research/2026-12-10/hve-dms-context-discovery-research.md",
+      "notes": "Representative PDFs, Word documents, spreadsheets, and source tables require authoring and export accessibility checks before they can be considered trustworthy sources.",
+      "assistiveTechValidated": [],
+      "personaImpact": ["screen-reader-user", "keyboard-only-user", "low-vision-user"],
+      "wcagLevel": "N/A",
+      "winningMethod": "document-audit",
+      "methodAdequacy": "decides"
+    },
+    {
+      "id": "EV-A11Y-011",
+      "evidenceId": "EV-A11Y-011",
+      "type": "attestation",
+      "surface": "desktop",
+      "framework": "wcag-22",
+      "criterion": "runtime-coverage",
+      "controlReference": "Cross-surface runtime and assistive-technology evidence",
+      "status": "gap",
+      "owner": "Qualified accessibility reviewer",
+      "reviewedAt": "2026-12-10",
+      "sourceUri": ".copilot-tracking/accessibility/hve-dms-implementation/experience-plan.md",
+      "notes": "No real Windows screen-reader, keyboard-only, zoom, reflow, high-contrast, or speech-input evidence exists. Exact browser, operating system, and AT versions remain open.",
+      "assistiveTechValidated": [],
+      "personaImpact": ["screen-reader-user", "keyboard-only-user", "screen-magnification-user", "speech-input-user", "reduced-memory-user"],
+      "wcagLevel": "AA",
+      "winningMethod": "manual-at",
+      "methodAdequacy": "decides"
+    },
+    {
+      "id": "EV-A11Y-012",
+      "evidenceId": "EV-A11Y-012",
+      "type": "document",
+      "surface": "desktop",
+      "framework": "section-508",
+      "criterion": "E202.1,E207.2",
+      "controlReference": "Section 508 procurement scope, exceptions, and qualified review",
+      "status": "gap",
+      "owner": "Accessibility and Compliance",
+      "reviewedAt": "2026-12-10",
+      "sourceUri": ".copilot-tracking/accessibility/hve-dms-implementation/experience-plan.md",
+      "notes": "Regulatory applicability, exception process, procurement commitments, review authority, and VPAT or ACR needs are unconfirmed.",
+      "assistiveTechValidated": [],
+      "personaImpact": ["all-in-scope-users"],
+      "wcagLevel": "N/A",
+      "winningMethod": "qualified-human-review",
+      "methodAdequacy": "decides"
+    }
+  ],
+  "gates": {
+    "discovery": {
+      "confirmed": true,
+      "confirmedAt": "2026-12-10T06:58:00Z",
+      "confirmedBy": "user"
+    },
+    "framework-selection": {
+      "confirmed": true,
+      "confirmedAt": "2026-12-10T06:59:00Z",
+      "confirmedBy": "user"
+    },
+    "standards-mapping": {
+      "confirmed": true,
+      "confirmedAt": "2026-12-10T07:00:00Z",
+      "confirmedBy": "user"
+    },
+    "plan-risk-assessment": {
+      "confirmed": true,
+      "confirmedAt": "2026-12-10T07:01:00Z",
+      "confirmedBy": "user"
+    },
+    "impact-evidence": {
+      "confirmed": true,
+      "confirmedAt": "2026-12-10T07:03:00Z",
+      "confirmedBy": "user"
+    },
+    "backlog-handoff": {
+      "confirmed": true,
+      "confirmedAt": "2026-12-10T07:08:00Z",
+      "confirmedBy": "user"
+    }
+  },
+  "planRiskAssessment": {
+    "tradeoffs": [
+      {
+        "id": "A11Y-TRADEOFF-001",
+        "issue": "ARIA APG is disabled on the assumption that all interaction contracts remain upstream-owned.",
+        "options": ["Disable for Wave 1", "Enable now and map any authored interaction"],
+        "decision": "accept",
+        "rationale": "User confirmed platform ownership as the current scope boundary. Reopen selection if any custom card, dialog, menu, live region, focus, or action behavior becomes project-owned.",
+        "owner": "Product and Technical",
+        "status": "accepted-with-watchlist",
+        "acceptedBy": "user"
+      },
+      {
+        "id": "A11Y-TRADEOFF-003",
+        "issue": "Launching multiple Microsoft 365 surfaces increases reach while creating inconsistent interaction, announcement, and fallback behavior.",
+        "options": ["Validate all four surfaces", "Select one primary pilot surface", "Defer channels without adequate evidence"],
+        "decision": "accept",
+        "rationale": "User selected parallel validation of Teams, Copilot, Outlook, and SharePoint. Each surface requires separate route, state, AT, and fallback evidence; a host-level pass cannot be reused.",
+        "owner": "Product and Technical",
+        "status": "accepted",
+        "acceptedBy": "user"
+      }
+    ],
+    "watchlist": [
+      {
+        "id": "A11Y-WATCH-001",
+        "item": "Confirm the exact Teams, Microsoft 365 Copilot, hub, and Outlook scope before criterion mapping.",
+        "owner": "Product and Technical"
+      },
+      {
+        "id": "A11Y-WATCH-002",
+        "item": "Confirm regulatory and procurement drivers, including Section 508 or European Accessibility Act applicability.",
+        "owner": "Accessibility and Compliance",
+        "status": "open"
+      },
+      {
+        "id": "A11Y-WATCH-003",
+        "item": "Confirm exact browser, operating-system, screen-reader, magnification, speech-input, and keyboard versions after confirming the pilot channel set.",
+        "owner": "Accessibility and Technical",
+        "status": "open"
+      },
+      {
+        "id": "A11Y-WATCH-004",
+        "item": "Validate Outlook's real user job and accessibility surface before treating it as an implemented pilot channel.",
+        "owner": "Product and UX",
+        "status": "open"
+      },
+      {
+        "id": "A11Y-WATCH-005",
+        "item": "If VPAT, ACR, or EAA evidence becomes required, link an SSSC Planner assessment and preserve shared evidence identifiers.",
+        "owner": "Accessibility and Procurement",
+        "status": "conditional"
+      },
+      {
+        "id": "A11Y-WATCH-006",
+        "item": "Resolve the explainability-versus-cognitive-load tradeoff for trust metadata. Proposed direction: concise summary, details on demand, and suppression until access is established.",
+        "owner": "UX, Security, Compliance, and a qualified accessibility reviewer",
+        "status": "pending-human-adjudication"
+      }
+    ],
+    "deferredMitigations": [],
+    "workItemSeeds": [
+      {
+        "seedId": "SEED-A11Y-001",
+        "surface": "desktop",
+        "framework": "wcag-22",
+        "criterion": "2.1.1,2.4.3,4.1.2,4.1.3,E207.6",
+        "severity": "critical",
+        "recommendedAction": "Validate the complete keyboard, focus, accessible-name, role, value, and announcement path across generated query, result, source-card, report, and recovery states for Teams and other desktop-hosted surfaces.",
+        "evidenceRefs": ["EV-A11Y-001", "EV-A11Y-002", "EV-A11Y-003", "EV-A11Y-004"],
+        "autonomyTier": "manual",
+        "crossPlannerRefs": [
+          {
+            "planner": "rai-planner",
+            "item": "RAI-WI-008",
+            "relationship": "shared-control",
+            "notes": "Trust semantics and user interpretation evidence is shared with the RAI assessment."
+          }
+        ]
+      },
+      {
+        "seedId": "SEED-A11Y-002",
+        "surface": "web",
+        "framework": "wcag-22",
+        "criterion": "1.4.3,1.4.4,1.4.10,1.4.11,1.4.12",
+        "severity": "major",
+        "recommendedAction": "Run rendered contrast, zoom, reflow, text-spacing, and non-text-contrast evidence across result, card, empty, error, and handoff states.",
+        "evidenceRefs": ["EV-A11Y-005", "EV-A11Y-006"],
+        "autonomyTier": "supervised"
+      },
+      {
+        "seedId": "SEED-A11Y-003",
+        "surface": "web",
+        "framework": "coga",
+        "criterion": "1.4,3.1,3.6,3.11,4.10,4.11",
+        "severity": "major",
+        "recommendedAction": "Test plain-language source authority, uncertainty, permission, report, and recovery behavior with representative users and revise the experience based on observed comprehension.",
+        "evidenceRefs": ["EV-A11Y-007"],
+        "autonomyTier": "supervised"
+      },
+      {
+        "seedId": "SEED-A11Y-004",
+        "surface": "desktop",
+        "framework": "section-508",
+        "criterion": "E208.2,E208.3,E208.4",
+        "severity": "critical",
+        "recommendedAction": "Create and validate accessible user support, human handoff, feedback, recovery, and operating documentation for the pilot.",
+        "evidenceRefs": ["EV-A11Y-008"],
+        "autonomyTier": "supervised"
+      },
+      {
+        "seedId": "SEED-A11Y-005",
+        "surface": "documents",
+        "framework": "section-508",
+        "criterion": "E205.3,E205.9,E205.10",
+        "severity": "major",
+        "recommendedAction": "Audit representative pilot documents and tables for accessible structure, alternative text, reading order, and keyboard use before treating them as approved source content.",
+        "evidenceRefs": ["EV-A11Y-010"],
+        "autonomyTier": "supervised"
+      },
+      {
+        "seedId": "SEED-A11Y-006",
+        "surface": "desktop",
+        "framework": "wcag-22",
+        "criterion": "cross-surface",
+        "severity": "critical",
+        "recommendedAction": "Define and execute the supported browser, OS, screen-reader, keyboard, speech-input, magnification, zoom, and high-contrast test matrix for every approved channel.",
+        "evidenceRefs": ["EV-A11Y-011"],
+        "autonomyTier": "supervised"
+      },
+      {
+        "seedId": "SEED-A11Y-007",
+        "surface": "desktop",
+        "framework": "section-508",
+        "criterion": "E202.1,E207.2",
+        "severity": "critical",
+        "recommendedAction": "Confirm procurement and regulatory applicability, exception authority, qualified reviewer responsibility, and VPAT or ACR requirements before external use.",
+        "evidenceRefs": ["EV-A11Y-012"],
+        "autonomyTier": "supervised"
+      },
+      {
+        "seedId": "SEED-A11Y-008",
+        "surface": "desktop",
+        "framework": "section-508",
+        "criterion": "E207.6",
+        "severity": "major",
+        "recommendedAction": "Verify loading, generated answer, no-result, permission, error, report confirmation, and human-handoff status announcements on every selected Microsoft 365 host.",
+        "evidenceRefs": ["EV-A11Y-009"],
+        "autonomyTier": "supervised"
+      }
+    ]
+  },
+  "userPreferences": {
+    "targetSystem": "github",
+    "autonomyTier": "supervised",
+    "handoffReviewer": "Accessibility lead with Product and Technical review"
+  },
+  "disclaimerShownAt": "2026-12-10T06:56:52Z",
+  "noticeLog": [
+    {
+      "noticeType": "session-start-disclaimer",
+      "shownAt": "2026-12-10T06:56:52Z",
+      "source": "accessibility-identity.instructions.md",
+      "details": {
+        "phase": "discovery",
+        "entryMode": "from-rai-plan"
+      }
+    },
+    {
+      "noticeType": "sanitization",
+      "shownAt": "2026-12-10T07:06:00Z",
+      "source": "accessibility-identity.instructions.md",
+      "details": {
+        "artifactPath": ".copilot-tracking/github-issues/discovery/hve-dms-implementation-a11y/issues-plan.md",
+        "rules": ["remove-internal-tracking-paths", "remove-absolute-paths", "remove-secrets-and-pii", "preserve-standards-identifiers"]
+      }
+    },
+    {
+      "noticeType": "handoff-disclaimer",
+      "shownAt": "2026-12-10T07:06:00Z",
+      "source": "accessibility-identity.instructions.md",
+      "details": {
+        "artifactPath": ".copilot-tracking/accessibility/hve-dms-implementation/backlog-handoff.md"
+      }
+    },
+    {
+      "noticeType": "handoff-disclaimer",
+      "shownAt": "2026-12-10T07:06:00Z",
+      "source": "accessibility-identity.instructions.md",
+      "details": {
+        "artifactPath": ".copilot-tracking/github-issues/discovery/hve-dms-implementation-a11y/issues-plan.md"
+      }
+    },
+    {
+      "noticeType": "professional-review-reminder",
+      "shownAt": "2026-12-10T07:06:00Z",
+      "source": "accessibility-identity.instructions.md",
+      "details": {
+        "phase": "backlog-handoff",
+        "reason": "rendered-github-draft-awaiting-human-confirmation"
+      }
+    }
+  ],
+  "handoffArtifacts": [
+    ".copilot-tracking/accessibility/hve-dms-implementation/backlog-handoff.md",
+    ".copilot-tracking/github-issues/discovery/hve-dms-implementation-a11y/issues-plan.md",
+    ".copilot-tracking/accessibility/hve-dms-implementation/experience-plan.md"
+  ],
+  "completion": {
+    "status": "complete",
+    "completedAt": "2026-12-10T07:08:00Z",
+    "disposition": "Draft GitHub handoff approved; no external tracker mutation authorized.",
+    "reviewPosture": "Not conformance evidence; qualified human accessibility and compliance review required before release or external use."
+  },
+  "discoverySummary": {
+    "surfaces": [
+      "Teams agent or experience",
+      "Microsoft 365 Copilot",
+      "Outlook integration",
+      "SharePoint document pages"
+    ],
+    "assistiveTechnologyCommitments": [
+      "Keyboard-only",
+      "Windows screen reader",
+      "Browser zoom and reflow",
+      "High contrast",
+      "Plain-language review",
+      "Speech input as a validation need",
+      "Exact browser, OS, and AT versions pending"
+    ],
+    "functionalAudienceNeeds": [
+      "Operate the task without a pointing device",
+      "Understand generated responses and source-card state through non-visual semantics",
+      "Use magnification, zoom, and reflow without losing actions or context",
+      "Understand trust and uncertainty without relying on color, audio, or dense metadata",
+      "Recover from permissions, empty, error, and no-answer states",
+      "Locate and operate Open, feedback, Helpful, Not helpful, Report, and human-handoff actions"
+    ],
+    "regulatoryStatus": "Unknown; no driver can be omitted or claimed until Accessibility and Compliance confirm it.",
+    "evidenceStatus": "Only draft PRD requirements exist; no prior audit, runtime probe, or assistive-technology evidence is available."
+  },
+  "raiPlanRef": ".copilot-tracking/rai-plans/hve-dms-implementation/rai-plan.md",
+  "securityPlanRef": null,
+  "ssscPlanRef": null
+}

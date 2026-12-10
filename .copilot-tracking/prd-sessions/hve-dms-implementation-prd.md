@@ -61,6 +61,7 @@ accountable target owners are approved.
 | Reported | Users search several places, ask colleagues, and use personal or team copies as workarounds. |
 | Evidence-backed synthetic fact | The sample inventory contains duplicates, blank owners, missing review dates, stale review dates, and unmanaged locations. |
 | Proposed | A Copilot Studio-based internal agent is the lowest-operational-burden first option. This remains a technical decision requiring validation. |
+| Proposed option | Microsoft Foundry can provide specialized pro-code tools to a Copilot Studio agent through an authenticated Toolbox MCP connection, or a separate SharePoint-grounding prototype and evaluation route. It is not the default Teams-first MVP. |
 | Open | Sponsor, budget owner, final pilot group, licenses, label policy, operational owners, and baseline are unconfirmed. |
 
 Evidence references: C32-C43 in
@@ -143,6 +144,9 @@ next step.
 * Automated deletion, retention changes, or records declaration
 * ERP, CRM, ticketing, email, or personal OneDrive knowledge sources
 * Custom model training on tenant data
+* A direct Microsoft Foundry agent as the default Teams experience. Foundry
+  SharePoint grounding and the Copilot harness are preview capabilities with
+  licensing and publication limitations.
 * Custom Azure retrieval in the initial release
 * Guaranteed commercial listing, revenue, or Marketplace publication
 
@@ -242,10 +246,14 @@ next step.
   SharePoint source, sensitivity, audit, and internal publication controls.
 * NFR-019: Required metadata exposure on each selected interaction surface
   shall be validated before that surface is accepted.
+* NFR-020: Where Microsoft Foundry is selected as a conditional extension,
+  the consuming experience shall preserve delegated access controls, approved
+  consent and policy enforcement, source citations, auditability, and supported
+  publication channels.
 
 ### Portability
 
-* NFR-020: The first release shall remain within the approved Microsoft 365
+* NFR-021: The first release shall remain within the approved Microsoft 365
   tenant boundary. Cross-tenant, external, or Marketplace portability is not a
   Wave 1 requirement.
 
@@ -324,6 +332,7 @@ next step.
 | DEP-006 | Baseline and agreed measurement method | PMO, SME, and Service Desk | Open |
 | DEP-007 | Security, Responsible AI, accessibility, and publication reviews | Assigned reviewers | Pending |
 | DEP-008 | Source cards expose required metadata or an approved fallback exists | Technical lead | Open |
+| DEP-009 | If Foundry is selected, approved project roles, same-tenant user identity, MCP or SharePoint connection, licensing, preview acceptance, consent, region, and publication route | Technical lead, Security, IT, and Procurement | Conditional |
 
 ## Constraints
 
@@ -356,6 +365,7 @@ next step.
 | OQ-006 | Which proposed metric thresholds become approved targets? | Open | Sponsor and Product owner |
 | OQ-007 | Which surfaces can expose all required source metadata? | Open | Technical lead |
 | OQ-008 | Is external publication intentionally excluded from this release? | Open | Product, Commercial, Security, and Operations |
+| OQ-009 | Is there a specialized Microsoft Foundry tool, evaluation, or governance need that Copilot Studio does not satisfy, and do its preview and licensing constraints justify inclusion? | Open | Product and Technical leads |
 
 ## Evidence and Decision Dispositions
 
@@ -363,9 +373,17 @@ next step.
 |--------|--------------|------------|-------------|
 | GAP-001 | C32-C35 | Users, rules, and scope | Incorporated with synthetic-evidence limits |
 | GAP-002 | C36-C41 | Functional, NFR, guardrail, journey, and test content | Incorporated as proposed draft requirements |
-| GAP-003 | C37, C43 | Architecture and publication alternatives | Incorporated as decision alternatives, not commitments |
+| GAP-003 | C37, C43, W1-W4 | Architecture and publication alternatives | Incorporated as decision alternatives, not commitments |
 | GAP-004 | C36, C41 | Metadata threshold | Deferred pending D13 resolution |
 | GAP-005 | C32, C36-C43 | Baseline and achieved outcomes | Retained as open assumptions; no performance claim made |
+| GAP-006 | W1-W4 | Microsoft Foundry option | Incorporated as a conditional tool, evaluation, or governance extension; direct Foundry SharePoint and Copilot harness routes remain prototype or preview-only |
+
+External references:
+
+* [Microsoft Foundry SharePoint grounding](https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/sharepoint)
+* [Microsoft Foundry Copilot harness](https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/use-tools-skills-copilot-harness)
+* [Microsoft Foundry Toolbox with Microsoft Copilot](https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/use-toolbox-copilot)
+* [Microsoft Agent 365 integration with Foundry](https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/agent-365-integration)
 
 Primary research artifact:
 `.copilot-tracking/research/2026-12-10/hve-dms-context-discovery-research.md`.

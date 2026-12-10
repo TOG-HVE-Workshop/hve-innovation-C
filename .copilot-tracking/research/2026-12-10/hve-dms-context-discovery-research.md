@@ -155,13 +155,33 @@ Responsible AI assessment is still explicitly pending.
 * Confidence and limits: Medium. Requirements are specific, but tenant
   behavior, labels, platform limits, and data-protection terms require review.
 
-### Credible architecture alternatives are evaluated
+### Microsoft Foundry is a conditional extension, not the default MVP
 
-The Copilot Studio agent is the recommended MVP because it is low-code,
-permission-aware in user context, and avoids custom infrastructure. A
-declarative agent remains a viable parallel option for users licensed for
-Microsoft 365 Copilot. Custom Azure retrieval offers more ranking control but
-has the highest cost and operating burden and is not justified for the pilot.
+Copilot Studio remains the recommended MVP because it is low-code,
+permission-aware in user context, and fits the intended internal surfaces. A
+declarative agent remains a viable parallel option for licensed Microsoft 365
+Copilot users.
+
+The current product name is `Microsoft Foundry`, not `Copilot Foundry`. It is a
+realistic option in limited roles:
+
+* A Copilot Studio agent can consume a Foundry Toolbox through an authenticated
+  MCP connection when specialized pro-code tools are required.
+* A Foundry Agent Service agent can use the SharePoint grounding tool for a
+  controlled prototype or evaluation.
+* A published Foundry agent can participate in Agent 365 inventory and
+  governance when the tenant is licensed and configured for Agent 365.
+
+These options do not establish Foundry as the default Teams-first DMS path.
+The direct SharePoint grounding tool is preview, requires delegated user
+identity, same-tenant access, Foundry project roles, and Microsoft 365 Copilot
+licensing or an approved pay-as-you-go model. It currently does not work when
+the agent is published to Microsoft Teams. The preview Microsoft Copilot
+harness for Foundry prompt agents also does not support the SharePoint
+grounding tool.
+
+Custom Azure retrieval offers more control but has the highest cost and
+operating burden and remains unjustified for the current pilot.
 
 Internal publication is the first path. The Copilot Agent Store and Marketplace
 options are deferred until repeatability, partner program enrollment,
@@ -170,9 +190,10 @@ resolved.
 
 * Questions: Q13
 * Evidence state: Evidence-backed design comparison
-* Evidence: C37, C43
-* Confidence and limits: Medium. Capability, licensing, and surface support
-  must be revalidated at build time.
+* Evidence: C37, C43, W1-W4
+* Confidence and limits: Medium. Current Microsoft documentation supports these
+  routes, but preview status, licensing, region, identity, consent, and
+  publishing behavior require tenant-specific validation.
 
 ### Material questions remain decision gates, not research mistakes
 
@@ -206,7 +227,7 @@ readiness.
   external publication as alternatives, not implicit requirements.
 * Rationale: The bounded pilot directly addresses the evidenced synthetic pain
   while preserving the existing Microsoft 365 security and operating model
-  (C32-C43).
+  (C32-C43, W1-W4).
 * What could change this result: Measured tenant evidence, approved licensing
   and labels, named ownership, completed role reviews, or a new business
   outcome that requires broader reach or custom retrieval.
@@ -215,6 +236,8 @@ readiness.
 |--------|----------|-----------------|----------|-------------|
 | Copilot Studio internal pilot | Bounded, permission-aware, low-code, fast feedback | Requires metadata, permissions, capacity, and support ownership | C37, C40 | Recommended for the workshop context |
 | Declarative Microsoft 365 Copilot agent | Native Copilot discovery for licensed users | Limited to licensed users; still needs instructions and source scope | C37 | Viable parallel alternative |
+| Microsoft Foundry Toolbox through Copilot Studio | Adds specialized pro-code tools while preserving the current internal experience | Requires Foundry roles, OAuth or MCP consent, Power Platform policy, and toolbox access | W3 | Conditional extension |
+| Microsoft Foundry Agent Service with SharePoint grounding | Supports a user-permission-trimmed prototype or evaluation | Preview, delegated-identity and same-tenant constraints, additional licensing, and no Teams publication for this tool | W1, W2 | Prototype or evaluation only |
 | Custom Azure retrieval | Maximum ranking control and extensibility | Highest cost and operating burden; unnecessary for current scope | C37 | Deferred unless validation shows a gap |
 | Broad migration and reorganization | Could improve more repositories | Larger change, permissions, retention, and adoption risk | C32, C36 | Outside current context |
 | External publication first | Potential partner reuse and revenue | Unresolved security, operations, packaging, and commercial gates | C25, C43 | Rejected for first release |
@@ -249,6 +272,7 @@ readiness.
 | D12 | Workshop context baseline | Proposed for continued use | Downstream human owner | Three-library internal pilot is the most evidence-backed scope | C32-C43 | Preserves a bounded baseline |
 | D13 | Metadata readiness threshold | Unresolved | Product, Technical, and content owners | Clarify 85% source-connection gate versus 100% pilot acceptance | C36, C41 | Prevents contradictory release criteria |
 | D14 | External publication | Deferred | Product, Commercial, Security, and Operations | Current evidence supports internal publication only | C37, C43 | Prevents premature commercial claims |
+| D15 | Microsoft Foundry role | Conditional option | Product and Technical leads | Retain Copilot Studio as default and add Foundry only for a validated tool, evaluation, or governance need | W1-W4 | Adds a realistic extension without changing the MVP boundary |
 
 ## Risks and Open Questions
 
@@ -263,6 +287,7 @@ readiness.
 | Medium | Quality | Metadata sparsity or uneven quality may bias retrieval | Wrong or incomplete sources can rank highly | Readiness audit and cross-library test review | Library owners and QA |
 | Medium | Accessibility and RAI | Review is designed but not completed | Users or restricted groups could receive an unsafe or inaccessible experience | Complete accessibility and Responsible AI review | Assigned reviewers |
 | Medium | Operations | Support, release, rollback, and quality SLA are incomplete | Pilot issues may not be owned or reversed | Complete operational handoff checklist | Product owner and Operations |
+| Medium | Platform and preview | Foundry routes may be previewed, licensed differently, or unavailable on the target surface | The option could be mistaken for a production-ready Teams route | Confirm preview, licensing, identity, roles, region, and publishing behavior before selection | Technical lead, Security, and Procurement |
 
 ## Planning Readiness and Next Step
 
@@ -270,8 +295,8 @@ readiness.
 |-------|--------|
 | Research disposition | executed |
 | Decision participation | user-retained; manual RPI context |
-| Planning Readiness | Ready for context-informed planning; the previously approved baseline remains the authority, while D13-D14 and the open operational gates must be carried forward |
-| Research depth and helpers | One complete focused Wider, Deeper, and Contrarian cycle; no helper use |
+| Planning Readiness | Ready for context-informed planning; Copilot Studio remains the baseline while D13-D15 and the open operational gates must be carried forward |
+| Research depth and helpers | One complete internal-evidence cycle plus a complete external Foundry revalidation cycle; no helper use |
 | Blockers | No blocker prevents planning for the bounded workshop scenario; implementation remains gated by sponsor, baseline, labels, licensing, permissions, ownership, and role reviews |
 | Output mode and planning support | analysis; supports a planning handoff without selecting implementation or widening scope |
 | Continuation owner | User / manual RPI Agent |
@@ -288,8 +313,8 @@ readiness.
 | Research posture and provenance | focused; caller named context discovery over approved workshop inputs |
 | Helper lane effort | auto; no helper selected because the evidence was bounded and directly readable |
 | Completion basis | All requested categories were covered; Wider, Deeper, and Contrarian waves completed; remaining gaps are decision or production evidence needs, not missing workshop categories |
-| Explicit limits or deadline | No external research, planning, implementation, review, backlog mutation, publication, or production access |
-| Codebase and external scope | Approved `.copilot-tracking/research/workshop-input/` package and session research; external scope none |
+| Explicit limits or deadline | No planning, implementation, review, backlog mutation, publication, or production access; external research limited to current official Microsoft Foundry documentation |
+| Codebase and external scope | Approved `.copilot-tracking/research/workshop-input/` package and session research; external scope limited to Microsoft Learn Foundry, Copilot, and Agent 365 documentation |
 | Initial candidate areas | Session context, SME evidence, requirements, design, architecture, backlog, validation, integration, publication, prior synthesis, and lean canvas |
 | Evidence root | .copilot-tracking/research/ |
 | Constraints and excluded sources | No sensitive production evidence; no unsupported client, Microsoft capability, financial, or commercial claims |
@@ -309,6 +334,7 @@ readiness.
 | Skill | requirements-author | Could interpret requirements | Skipped because this pass does not author or revise requirements |
 | Skill | outcome-hypothesis | Could formalize an investment hypothesis | Skipped because the caller requested context discovery, not outcome-hypothesis approval |
 | Skill | owasp-agentic or owasp-llm | Could broaden AI threat analysis | Skipped because the requested scope is existing guardrail discovery, not a security assessment |
+| Skill | untrusted-content-boundary | Governs treatment of external pages as evidence | Selected for official Microsoft documentation |
 
 #### Direction and Participation Log
 
@@ -376,6 +402,65 @@ readiness.
 * Readiness or revalidation effect: Planning may use the context, with open
   decisions and implementation gates preserved.
 
+#### Cycle 2
+
+* Active posture, controls, and limits: focused external revalidation of the
+  requested Microsoft Foundry option; no source choice or implementation
+  commitment.
+
+##### Wave 1: Wider
+
+* Focus and questions: Establish the accurate product terminology and identify
+  current Foundry routes related to SharePoint, Copilot Studio, Microsoft 365,
+  and agent governance.
+* Evidence: Current Microsoft documentation uses Microsoft Foundry and covers
+  SharePoint grounding, a Copilot harness, Foundry Toolbox connections to
+  Copilot Studio, and Agent 365 governance (W1-W4).
+* Reflection: Foundry is applicable, but its role must remain separate from the
+  default Copilot Studio experience.
+
+##### Wave 2: Deeper
+
+* Focus and questions: Verify identity, licensing, preview, publishing, and
+  integration constraints for this scenario.
+* Evidence: Direct SharePoint grounding is preview, delegated-user,
+  same-tenant, and role-dependent. The route requires Microsoft 365 Copilot
+  licensing or an approved pay-as-you-go model and does not work when published
+  to Teams. The Copilot harness is preview and does not support the SharePoint
+  grounding tool. A Foundry Toolbox can be consumed by Copilot Studio through
+  authenticated MCP (W1-W3).
+* Reflection: Foundry fits as specialized tooling or a separate evaluation path,
+  not as the default Teams-first pilot agent.
+
+##### Wave 3: Contrarian
+
+* Focus and questions: Test whether Foundry materially improves the first slice
+  after preview, licensing, identity, governance, and publishing constraints
+  are considered.
+* Evidence: Foundry adds pro-code tools, evaluation, model flexibility, and
+  Agent 365 governance. It also adds Azure resource, role, consent, region,
+  data-residency, licensing, and operating decisions (W1-W4).
+* Reflection: Use Foundry only when the pilot identifies a need Copilot Studio
+  cannot meet. Preserve direct Foundry SharePoint as prototype or evaluation
+  behavior until its preview and publication constraints change.
+
+##### Synthesis and Re-entry
+
+| Material or claim | Evidence | Disposition | Rationale | User-facing effect |
+|-------------------|----------|-------------|-----------|--------------------|
+| `Copilot Foundry` is the current product name | W1-W4 | Rejected | Official documentation names Microsoft Foundry and separately names the Microsoft Copilot harness | Use accurate terminology |
+| Foundry replaces Copilot Studio in Wave 1 | W1, W2 | Rejected | Preview and Teams publishing constraints conflict with the current route | Preserve Copilot Studio as default |
+| Foundry Toolbox extends a Copilot Studio agent | W3 | Accepted as conditional option | It preserves the existing internal user experience while adding specialized tools | Adds D15 |
+| Direct Foundry SharePoint grounding is production-ready for Teams | W1, W2 | Rejected | Preview, licensing, identity, and Teams constraints remain | Limit to prototype or evaluation |
+| Agent 365 governance may justify later Foundry use | W4 | Deferred | Tenant licensing, enablement, ownership, and data-residency decisions remain | Preserve a future governance option |
+
+* Another complete three-wave cycle needed: No.
+* Trigger or stop basis: Official sources cover current Foundry naming, tools,
+  preview limitations, publishing behavior, and Agent 365 governance. Remaining
+  decisions require tenant-specific evidence.
+* Readiness or revalidation effect: Planning can include a gated Foundry option
+  without changing the Copilot Studio MVP.
+
 ### Evidence Log
 
 * Helpers: None.
@@ -394,6 +479,10 @@ readiness.
 | C41 | Test questions, expected behavior, illustrative result, and target rates | `.copilot-tracking/research/workshop-input/architecture/05c-agent-validation-test-set.xlsx` | 2026-12-10 workshop upload | extract | Medium | Only Q01 is populated as an example |
 | C42 | Delivery work, dependencies, risk owners, and validation tasks | `.copilot-tracking/research/workshop-input/backlog/03-backlog.xlsx` | 2026-12-10 workshop upload | extract | High | Backlog is draft and unexecuted |
 | C43 | Integration and publication readiness gates, owners, limitations, and internal-first path | `.copilot-tracking/research/workshop-input/integration/06-solution-integration-handoff.pdf`; `.copilot-tracking/research/workshop-input/publication/07-publication-readiness-checklist.pdf` | 2026-12-10 workshop upload | read and prior extraction | High | Pending checklist items remain unresolved |
+| W1 | Foundry SharePoint grounding, delegated identity, licensing, and preview limits | [Use SharePoint tool with the agent API (preview)](https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/sharepoint) | 2026-12-10; Microsoft Learn | external research | High | Direct route is preview and does not work when published to Teams |
+| W2 | Foundry Copilot harness prerequisites and current limitations | [Use the Microsoft Copilot harness with prompt agents](https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/use-tools-skills-copilot-harness) | 2026-12-10; Microsoft Learn | external research | High | Preview; SharePoint grounding tool is unsupported by the harness |
+| W3 | Foundry Toolbox integration with Copilot Studio and Microsoft 365 Copilot | [Use a toolbox in Microsoft Foundry with Microsoft Copilot](https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/use-toolbox-copilot) | 2026-12-10; Microsoft Learn | external research | High | Authenticated MCP requires app consent, user roles, and policy review |
+| W4 | Agent 365 registry and governance for Foundry agents | [Microsoft Agent 365 integration with Foundry](https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/agent-365-integration) | 2026-12-10; Microsoft Learn | external research | High | Requires Agent 365 licensing and tenant enablement; residency models differ |
 
 #### Contradictions and Conflicts
 
@@ -407,6 +496,11 @@ readiness.
   benefit claim.
 * The validation workbook shows passing formulas for one populated example
   (C41). Resolution: treat it as test design and tooling, not pilot validation.
+* The requested term `Copilot Foundry` is not used as a standalone product
+  name in the official sources. Microsoft Foundry, the Microsoft Copilot
+  harness, Foundry Agent Service, and Copilot Studio are separate named
+  capabilities (W1-W4). Resolution: use accurate platform names and name the
+  specific integration route.
 
 ### Artifact Self-Check
 
@@ -416,6 +510,7 @@ readiness.
 * [x] Wider, Deeper, and Contrarian waves are complete with reflections and dispositions
 * [x] AI guardrails and known failure cases are traced to approved workshop evidence
 * [x] Internal contradictions and alternatives are preserved
+* [x] Current external platform evidence is cited with stable `W#` IDs and retrieval dates
 * [x] No planning, implementation, review, backlog, publication, or external mutation occurred
 * Checked sections: All
-* Missing or limited sections: No production evidence, completed pilot, measured baseline, or final platform/licensing review exists
+* Missing or limited sections: No production evidence, completed pilot, measured baseline, tenant-specific Foundry need, or final platform/licensing review exists

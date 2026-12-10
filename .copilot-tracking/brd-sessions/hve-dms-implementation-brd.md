@@ -109,7 +109,10 @@ time, and feedback-closure targets require human acceptance and validation.
 * Customer-facing or externally shared agent experiences in Wave 1
 * Automated deletion, retention enforcement, or records declaration
 * ERP, CRM, ticketing-system, email, or personal OneDrive knowledge ingestion
-* A custom retrieval platform or custom model for the initial pilot
+* Replacing the internal Copilot Studio experience with a custom platform or
+  custom model
+* A Microsoft Foundry-hosted end-user agent as the default production path. A
+  conditional Foundry prototype or tool extension remains a proposed option.
 * Marketplace or Copilot Agent Store publication in Wave 1
 * Guaranteed commercial revenue, pricing, or product-market fit
 
@@ -169,6 +172,10 @@ time, and feedback-closure targets require human acceptance and validation.
 * CON-006: Approved production Microsoft 365 content and sensitive evidence
   must remain in approved controlled systems and are not to be copied into the
   repository.
+* CON-007: If Microsoft Foundry is selected, SharePoint grounding, user
+  identity, project roles, preview acceptance, licensing, same-tenant access,
+  region, consent, and Teams publication limitations shall be validated before
+  commitment.
 
 ## Acceptance Criteria
 
@@ -195,6 +202,7 @@ time, and feedback-closure targets require human acceptance and validation.
 | DD-002 | Use a declarative Microsoft 365 Copilot agent as a possible parallel option for licensed users. | Proposed alternative | Capability and licensing confirmation |
 | DD-003 | Keep custom Azure retrieval and external publication out of the first scope. | Proposed decision | Confirmed by available workshop evidence, subject to review |
 | DD-004 | Treat 85% metadata readiness as a possible connection gate and 100% completeness as a final pilot criterion. | Proposed decision | Product, Technical, and content-owner reconciliation |
+| DD-005 | Keep Copilot Studio as the primary internal experience and consider Microsoft Foundry only as a conditional pro-code toolbox, evaluation, or governance extension. | Proposed decision | Validate the need, licensing, identity, preview, tenant, and publishing route |
 
 ## Dependencies
 
@@ -207,6 +215,7 @@ time, and feedback-closure targets require human acceptance and validation.
 | DEP-005 | Approved licensing and capacity model | IT and Procurement | Open decision |
 | DEP-006 | Product owner and Content Quality queue owner | Product and Operations | Required |
 | DEP-007 | Security, Accessibility, Responsible AI, and publication-readiness reviews | Assigned reviewers | Pending |
+| DEP-008 | If Foundry is selected, an approved Foundry project, user roles, MCP or SharePoint identity, licensing, consent, region, preview acceptance, and Agent 365 governance decision | Technical lead, Security, and Procurement | Conditional |
 
 ## Risks
 
@@ -236,6 +245,7 @@ time, and feedback-closure targets require human acceptance and validation.
 | OQ-008 | Can every required source field be shown on each approved interaction surface? | Technical lead | PRD | Open |
 | OQ-009 | Which proposed outcome thresholds become committed pilot targets? | Executive sponsor and Product owner | Planning | Open |
 | OQ-010 | Is the external commercial or publication path intentionally out of scope for the approved first release? | Product and Commercial owners | Planning | Open |
+| OQ-011 | Does the pilot need a Microsoft Foundry tool, evaluation, or governance capability that Copilot Studio cannot satisfy? | Product and Technical leads | Planning | Open |
 
 ## Evidence Sources
 

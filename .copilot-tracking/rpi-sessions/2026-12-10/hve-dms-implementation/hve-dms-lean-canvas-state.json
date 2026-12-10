@@ -66,6 +66,11 @@
       "decision": "External publication",
       "status": "deferred",
       "evidence": "C37 and C43 support internal-first publication; external listing requires later security, operational, partner, and commercial gates"
+    },
+    {
+      "decision": "Microsoft Foundry role",
+      "status": "conditional-option",
+      "evidence": "W1-W4 support a Foundry Toolbox, prototype, evaluation, or Agent 365 governance option; preview, identity, licensing, and Teams constraints prevent making it the default MVP"
     }
   ],
   "blockers": [
@@ -82,8 +87,8 @@
   "prioritized_follow_ups": [
     {
       "rank": 1,
-      "task": "Plan the internal three-library workshop MVP",
-      "rationale": "Context discovery is complete and the approved baseline supports a focused Planning handoff",
+      "task": "Plan the internal three-library workshop MVP with Microsoft Foundry as a conditional option",
+      "rationale": "Context discovery now includes current Foundry evidence while preserving Copilot Studio as the default",
       "evidence": ".copilot-tracking/research/2026-12-10/hve-dms-context-discovery-research.md"
     }
   ]

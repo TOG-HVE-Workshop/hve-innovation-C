@@ -35,6 +35,16 @@
       "authority": "primary approved-evidence synthesis"
     },
     {
+      "file": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/sharepoint",
+      "status": "integrated",
+      "authority": "current Microsoft Foundry SharePoint and preview constraints"
+    },
+    {
+      "file": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/use-toolbox-copilot",
+      "status": "integrated",
+      "authority": "current Foundry Toolbox to Copilot Studio integration"
+    },
+    {
       "file": ".copilot-tracking/research/workshop-input/requirements/02-requirements.docx",
       "status": "integrated"
     },
@@ -60,6 +70,7 @@
     "Resolve or assign OQ-001 through OQ-008",
     "Validate technical feasibility and surface support",
     "Reconcile the 85 percent readiness gate with the 100 percent pilot target",
+    "Evaluate OQ-009 before assigning any Microsoft Foundry capability to the first release",
     "Advance to PRD Validate only after ownership and evidence gates are reviewed"
   ],
   "qualityChecks": [
@@ -110,6 +121,11 @@
       "id": "D13",
       "status": "open",
       "summary": "Reconcile 85 percent metadata readiness with 100 percent accepted pilot completeness"
+    },
+    {
+      "id": "DD-004",
+      "status": "conditional-option",
+      "summary": "Use Microsoft Foundry only when a validated tool, evaluation, or governance need exceeds Copilot Studio"
     }
   ],
   "openQuestions": [
@@ -120,7 +136,8 @@
     "OQ-005",
     "OQ-006",
     "OQ-007",
-    "OQ-008"
+    "OQ-008",
+    "OQ-009"
   ],
   "userPreferences": {
     "detail-level": "concise",

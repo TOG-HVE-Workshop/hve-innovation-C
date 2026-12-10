@@ -64,6 +64,7 @@
     "Obtain qualified human review of the BRD outline",
     "Resolve or assign OQ-001 through OQ-010",
     "Confirm whether numeric targets are accepted for the planning baseline",
+    "Evaluate whether OQ-011 demonstrates a Microsoft Foundry extension need",
     "Advance to BRD Define only after Discover scope and ownership are approved"
   ],
   "qualityChecks": [
@@ -109,6 +110,11 @@
       "id": "DD-004",
       "status": "open",
       "summary": "Clarify 85% metadata readiness versus 100% pilot completeness"
+    },
+    {
+      "id": "DD-005",
+      "status": "proposed",
+      "summary": "Keep Copilot Studio as the default and consider Microsoft Foundry only as a conditional tool, evaluation, or governance extension"
     }
   ],
   "userPreferences": {
